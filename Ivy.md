@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Ivy — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/ivy/card.png" alt="Ivy" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: SMG / automatic carbine. Magazine: 33 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 25% orange, 30% green, 45% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Entangling Thorns | Create a damaging control zone. |
-| 2 — Kudzu Connection | Link with allies to share combat benefits. |
-| 3 — Stone Form | Become stone and stun on landing. |
-| 4 — Air Drop | Fly and transport an ally or offensive payload. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/ivy/1-entangling-thorns.png" alt="Entangling Thorns" width="36"> 1 — Entangling Thorns | Create a damaging control zone. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/ivy/2-kudzu-connection.png" alt="Kudzu Connection" width="36"> 2 — Kudzu Connection | Link with allies to share combat benefits. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/ivy/3-stone-form.png" alt="Stone Form" width="36"> 3 — Stone Form | Become stone and stun on landing. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/ivy/4-air-drop.png" alt="Air Drop" width="36"> 4 — Air Drop | Fly and transport an ally or offensive payload. |
 
 **Combat:** Shoot while supporting allies. Alternate between area pressure, protection and movement.
 

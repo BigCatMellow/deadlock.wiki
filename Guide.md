@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Deadlock — Gameplay guide
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/promotional/hero_capsule.jpg" alt="Official Deadlock promotional illustration" width="840">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 ## About this document
 
 Use this document to learn Deadlock, select heroes, select items, and make decisions during a match.

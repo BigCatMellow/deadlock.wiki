@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Wraith — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/wraith/card.png" alt="Wraith" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: SMG / automatic carbine. Magazine: 52 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 40% orange, 20% green, 40% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Card Trick | Generate suit-dependent cards through weapon damage. |
-| 2 — Project Mind | Teleport to a chosen position. |
-| 3 — Full Auto | Boost fire rate and add Spirit damage. |
-| 4 — Telekinesis | Lift and slam an enemy at a chosen location. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/wraith/1-card-trick.png" alt="Card Trick" width="36"> 1 — Card Trick | Generate suit-dependent cards through weapon damage. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/wraith/2-project-mind.png" alt="Project Mind" width="36"> 2 — Project Mind | Teleport to a chosen position. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/wraith/3-full-auto.png" alt="Full Auto" width="36"> 3 — Full Auto | Boost fire rate and add Spirit damage. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/wraith/4-telekinesis.png" alt="Telekinesis" width="36"> 4 — Telekinesis | Lift and slam an enemy at a chosen location. |
 
 **Combat:** Shoot to generate cards, spend cards for pressure and keep teleport for escape.
 

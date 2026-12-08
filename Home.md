@@ -1,5 +1,5 @@
 <!-- deadlock-companion: homepage start -->
-![Original illustration of a moonlit city, occult sigil and elevated rail. Deadlock Companion: learn the game, control the map, find your hero.](https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/home-banner.svg)
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/promotional/library_hero.jpg" alt="Official Deadlock character ensemble artwork" width="1000">
 
 **An unofficial gameplay reference for Deadlock.** Learn the game, choose a hero, and make better decisions during a match.
 
@@ -38,12 +38,12 @@ These are suggested heroes to try. The list is not a ranking of hero strength.
 
 | Hero | Why try this hero? |
 | --- | --- |
-| [Wraith](Wraith) | Use automatic gunfire and cards. |
-| [Seven](Seven) | Use burst fire and electrical attacks. |
-| [Paradox](Paradox) | Change enemy positions and control fights. |
-| [Ivy](Ivy) | Shoot enemies and help allies. |
-| [Kelvin](Kelvin) | Slow enemies and protect allies. |
-| [Holliday](Holliday) | Use precision shots and unusual movement. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/wraith/icon.png" alt="Wraith" width="56"> [Wraith](Wraith) | Use automatic gunfire and cards. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/seven/icon.png" alt="Seven" width="56"> [Seven](Seven) | Use burst fire and electrical attacks. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/paradox/icon.png" alt="Paradox" width="56"> [Paradox](Paradox) | Change enemy positions and control fights. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/ivy/icon.png" alt="Ivy" width="56"> [Ivy](Ivy) | Shoot enemies and help allies. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/kelvin/icon.png" alt="Kelvin" width="56"> [Kelvin](Kelvin) | Slow enemies and protect allies. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/holliday/icon.png" alt="Holliday" width="56"> [Holliday](Holliday) | Use precision shots and unusual movement. |
 
 [Compare weapon types](Weapon-types) · [Read the complete hero reference](Complete-hero-reference)
 
@@ -61,6 +61,6 @@ The guide uses ASD-STE100-inspired technical English. Game terms remain in use. 
 
 Game data comes from a December 2026 reference snapshot. Valve can change heroes, items, and rules. Check the game for current information. Build suggestions are not proven optimal builds.
 
-Artwork: original illustrations for this project. Deadlock belongs to Valve Corporation. This project is not affiliated with Valve.
+Artwork: official game images from Valve Corporation and original project illustrations. [Sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game). This project is unofficial and noncommercial.
 
 <!-- deadlock-companion: homepage end -->

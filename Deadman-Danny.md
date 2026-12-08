@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Deadman Danny — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/deadman-danny/card.png" alt="Deadman Danny" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Rocket-style launcher. Magazine: 14 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 20% orange, 25% green, 55% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Strix Salvo | Lay missile marks for charged shots. |
-| 2 — Chimera Mk1 | Fly with a heat-limited jetpack and dive. |
-| 3 — Jettison Fuel | Spray fuel and propel backward. |
-| 4 — Close The Deal | Grab a foe and crash down together. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/deadman-danny/1-strix-salvo.png" alt="Strix Salvo" width="36"> 1 — Strix Salvo | Lay missile marks for charged shots. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/deadman-danny/2-chimera-mk1.png" alt="Chimera Mk1" width="36"> 2 — Chimera Mk1 | Fly with a heat-limited jetpack and dive. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/deadman-danny/3-jettison-fuel.png" alt="Jettison Fuel" width="36"> 3 — Jettison Fuel | Spray fuel and propel backward. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/deadman-danny/4-close-the-deal.png" alt="Close The Deal" width="36"> 4 — Close The Deal | Grab a foe and crash down together. |
 
 **Combat:** Use aerial angles and explosives, then reposition before being focused.
 

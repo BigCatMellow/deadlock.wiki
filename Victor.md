@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Victor — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/victor/card.png" alt="Victor" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Automatic staple gun / pistol. Magazine: 24 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 15% orange, 30% green, 55% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Pain Battery | Convert accumulated damage into shocking bolts. |
-| 2 — Jumpstart | Spend health for regeneration and speed. |
-| 3 — Aura of Suffering | Damage yourself and nearby enemies. |
-| 4 — Shocking Reanimation | Revive after lethal damage with an area stun. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/victor/1-pain-battery.png" alt="Pain Battery" width="36"> 1 — Pain Battery | Convert accumulated damage into shocking bolts. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/victor/2-jumpstart.png" alt="Jumpstart" width="36"> 2 — Jumpstart | Spend health for regeneration and speed. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/victor/3-aura-of-suffering.png" alt="Aura of Suffering" width="36"> 3 — Aura of Suffering | Damage yourself and nearby enemies. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/victor/4-shocking-reanimation.png" alt="Shocking Reanimation" width="36"> 4 — Shocking Reanimation | Revive after lethal damage with an area stun. |
 
 **Combat:** Combine durable close-range combat and ability pressure. Avoid getting isolated.
 

@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # The Doorman — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/the-doorman/card.png" alt="The Doorman" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Precision sidearm. Magazine: 8 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 15% orange, 30% green, 55% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Call Bell | Throw a bell that can be shot to detonate. |
-| 2 — Doorway | Link two positions with portals. |
-| 3 — Luggage Cart | Push or carry targets along a path. |
-| 4 — Hotel Guest | Temporarily send an enemy to the hotel. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/the-doorman/1-call-bell.png" alt="Call Bell" width="36"> 1 — Call Bell | Throw a bell that can be shot to detonate. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/the-doorman/2-doorway.png" alt="Doorway" width="36"> 2 — Doorway | Link two positions with portals. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/the-doorman/3-luggage-cart.png" alt="Luggage Cart" width="36"> 3 — Luggage Cart | Push or carry targets along a path. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/the-doorman/4-hotel-guest.png" alt="Hotel Guest" width="36"> 4 — Hotel Guest | Temporarily send an enemy to the hotel. |
 
 **Combat:** Set up routes and displacement opportunities, then exploit enemies' positioning mistakes.
 

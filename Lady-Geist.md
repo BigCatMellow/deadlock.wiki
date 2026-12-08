@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Lady Geist — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/lady-geist/card.png" alt="Lady Geist" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Heavy pistol. Magazine: 9 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 15% orange, 30% green, 55% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Essence Bomb | Spend health on an explosive area attack. |
-| 2 — Life Drain | Transfer health through a tether. |
-| 3 — Malice | Trade health for stacking damage vulnerability. |
-| 4 — Soul Exchange | Swap health with an opponent. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/lady-geist/1-essence-bomb.png" alt="Essence Bomb" width="36"> 1 — Essence Bomb | Spend health on an explosive area attack. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/lady-geist/2-life-drain.png" alt="Life Drain" width="36"> 2 — Life Drain | Transfer health through a tether. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/lady-geist/3-malice.png" alt="Malice" width="36"> 3 — Malice | Trade health for stacking damage vulnerability. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/lady-geist/4-soul-exchange.png" alt="Soul Exchange" width="36"> 4 — Soul Exchange | Swap health with an opponent. |
 
 **Combat:** Apply ability damage while managing health and using weapon shots between casts.
 

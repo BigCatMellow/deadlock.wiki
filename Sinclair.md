@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Sinclair — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/sinclair/card.png" alt="Sinclair" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Burst projectile rifle. Magazine: 16 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 15% orange, 20% green, 65% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Vexing Bolt | Guide a magical bolt. |
-| 2 — Spectral Assistant | Deploy a shooting decoy and swap with it. |
-| 3 — Rabbit Hex | Transform enemies and restrict actions. |
-| 4 — Audience Participation | Copy an enemy ultimate. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/sinclair/1-vexing-bolt.png" alt="Vexing Bolt" width="36"> 1 — Vexing Bolt | Guide a magical bolt. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/sinclair/2-spectral-assistant.png" alt="Spectral Assistant" width="36"> 2 — Spectral Assistant | Deploy a shooting decoy and swap with it. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/sinclair/3-rabbit-hex.png" alt="Rabbit Hex" width="36"> 3 — Rabbit Hex | Transform enemies and restrict actions. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/sinclair/4-audience-participation.png" alt="Audience Participation" width="36"> 4 — Audience Participation | Copy an enemy ultimate. |
 
 **Combat:** Use spells and copied abilities creatively. Keep enough cooldown and safety to adapt.
 

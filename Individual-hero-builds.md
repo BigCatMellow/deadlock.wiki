@@ -11,50 +11,21 @@ The early, core, and late item groups describe general priorities. In Street Bra
 
 ## Select a hero
 
-- [Abrams](Abrams)
-- [Apollo](Apollo)
-- [Baba](Baba)
-- [Bebop](Bebop)
-- [Billy](Billy)
-- [Calico](Calico)
-- [Celeste](Celeste)
-- [Deadman Danny](Deadman-Danny)
-- [Drifter](Drifter)
-- [Dynamo](Dynamo)
-- [Graves](Graves)
-- [Grey Talon](Grey-Talon)
-- [Haze](Haze)
-- [Holliday](Holliday)
-- [Infernus](Infernus)
-- [Ivy](Ivy)
-- [Kelvin](Kelvin)
-- [Lady Geist](Lady-Geist)
-- [Lash](Lash)
-- [McGinnis](McGinnis)
-- [Mina](Mina)
-- [Mirage](Mirage)
-- [Mo & Krill](Mo-and-Krill)
-- [Nurse Harrow](Nurse-Harrow)
-- [Paige](Paige)
-- [Paradox](Paradox)
-- [Pocket](Pocket)
-- [Rat King](Rat-King)
-- [Rem](Rem)
-- [Seven](Seven)
-- [Shiv](Shiv)
-- [Silver](Silver)
-- [Sinclair](Sinclair)
-- [Solomon](Solomon)
-- [The Doorman](The-Doorman)
-- [Venator](Venator)
-- [Victor](Victor)
-- [Vindicta](Vindicta)
-- [Violet](Violet)
-- [Viscous](Viscous)
-- [Vyper](Vyper)
-- [Warden](Warden)
-- [Wraith](Wraith)
-- [Yamato](Yamato)
+| Hero | Hero | Hero | Hero |
+| --- | --- | --- | --- |
+| [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/abrams/card.png" alt="Abrams" width="96">](Abrams) <br> [Abrams](Abrams) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/apollo/card.png" alt="Apollo" width="96">](Apollo) <br> [Apollo](Apollo) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/baba/card.png" alt="Baba" width="96">](Baba) <br> [Baba](Baba) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/bebop/card.png" alt="Bebop" width="96">](Bebop) <br> [Bebop](Bebop) |
+| [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/billy/card.png" alt="Billy" width="96">](Billy) <br> [Billy](Billy) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/calico/card.png" alt="Calico" width="96">](Calico) <br> [Calico](Calico) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/celeste/card.png" alt="Celeste" width="96">](Celeste) <br> [Celeste](Celeste) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/deadman-danny/card.png" alt="Deadman Danny" width="96">](Deadman-Danny) <br> [Deadman Danny](Deadman-Danny) |
+| [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/drifter/card.png" alt="Drifter" width="96">](Drifter) <br> [Drifter](Drifter) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/dynamo/card.png" alt="Dynamo" width="96">](Dynamo) <br> [Dynamo](Dynamo) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/graves/card.png" alt="Graves" width="96">](Graves) <br> [Graves](Graves) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/grey-talon/card.png" alt="Grey Talon" width="96">](Grey-Talon) <br> [Grey Talon](Grey-Talon) |
+| [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/haze/card.png" alt="Haze" width="96">](Haze) <br> [Haze](Haze) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/holliday/card.png" alt="Holliday" width="96">](Holliday) <br> [Holliday](Holliday) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/infernus/card.png" alt="Infernus" width="96">](Infernus) <br> [Infernus](Infernus) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/ivy/card.png" alt="Ivy" width="96">](Ivy) <br> [Ivy](Ivy) |
+| [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/kelvin/card.png" alt="Kelvin" width="96">](Kelvin) <br> [Kelvin](Kelvin) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/lady-geist/card.png" alt="Lady Geist" width="96">](Lady-Geist) <br> [Lady Geist](Lady-Geist) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/lash/card.png" alt="Lash" width="96">](Lash) <br> [Lash](Lash) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/mcginnis/card.png" alt="McGinnis" width="96">](McGinnis) <br> [McGinnis](McGinnis) |
+| [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/mina/card.png" alt="Mina" width="96">](Mina) <br> [Mina](Mina) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/mirage/card.png" alt="Mirage" width="96">](Mirage) <br> [Mirage](Mirage) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/mo-krill/card.png" alt="Mo &amp; Krill" width="96">](Mo-and-Krill) <br> [Mo & Krill](Mo-and-Krill) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/nurse-harrow/card.png" alt="Nurse Harrow" width="96">](Nurse-Harrow) <br> [Nurse Harrow](Nurse-Harrow) |
+| [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/paige/card.png" alt="Paige" width="96">](Paige) <br> [Paige](Paige) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/paradox/card.png" alt="Paradox" width="96">](Paradox) <br> [Paradox](Paradox) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/pocket/card.png" alt="Pocket" width="96">](Pocket) <br> [Pocket](Pocket) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/rat-king/card.png" alt="Rat King" width="96">](Rat-King) <br> [Rat King](Rat-King) |
+| [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/rem/card.png" alt="Rem" width="96">](Rem) <br> [Rem](Rem) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/seven/card.png" alt="Seven" width="96">](Seven) <br> [Seven](Seven) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/shiv/card.png" alt="Shiv" width="96">](Shiv) <br> [Shiv](Shiv) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/silver/card.png" alt="Silver" width="96">](Silver) <br> [Silver](Silver) |
+| [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/sinclair/card.png" alt="Sinclair" width="96">](Sinclair) <br> [Sinclair](Sinclair) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/solomon/card.png" alt="Solomon" width="96">](Solomon) <br> [Solomon](Solomon) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/the-doorman/card.png" alt="The Doorman" width="96">](The-Doorman) <br> [The Doorman](The-Doorman) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/venator/card.png" alt="Venator" width="96">](Venator) <br> [Venator](Venator) |
+| [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/victor/card.png" alt="Victor" width="96">](Victor) <br> [Victor](Victor) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/vindicta/card.png" alt="Vindicta" width="96">](Vindicta) <br> [Vindicta](Vindicta) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/violet/card.png" alt="Violet" width="96">](Violet) <br> [Violet](Violet) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/viscous/card.png" alt="Viscous" width="96">](Viscous) <br> [Viscous](Viscous) |
+| [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/vyper/card.png" alt="Vyper" width="96">](Vyper) <br> [Vyper](Vyper) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/warden/card.png" alt="Warden" width="96">](Warden) <br> [Warden](Warden) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/wraith/card.png" alt="Wraith" width="96">](Wraith) <br> [Wraith](Wraith) | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/yamato/card.png" alt="Yamato" width="96">](Yamato) <br> [Yamato](Yamato) |
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
 ---
 

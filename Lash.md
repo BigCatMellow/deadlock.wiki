@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Lash — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/lash/card.png" alt="Lash" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Burst rifle. Magazine: 29 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 10% orange, 25% green, 65% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Ground Strike | Dive from above for area damage. |
-| 2 — Grapple | Swing toward a target and regain air movement. |
-| 3 — Flog | Whip enemies to recover health. |
-| 4 — Death Slam | Gather and throw enemies into a landing zone. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/lash/1-ground-strike.png" alt="Ground Strike" width="36"> 1 — Ground Strike | Dive from above for area damage. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/lash/2-grapple.png" alt="Grapple" width="36"> 2 — Grapple | Swing toward a target and regain air movement. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/lash/3-flog.png" alt="Flog" width="36"> 3 — Flog | Whip enemies to recover health. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/lash/4-death-slam.png" alt="Death Slam" width="36"> 4 — Death Slam | Gather and throw enemies into a landing zone. |
 
 **Combat:** Use aerial movement to initiate on advantageous terrain, then leave before retaliation.
 

@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Haze — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/haze/card.png" alt="Haze" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Dual SMGs. Magazine: 25 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 60% orange, 30% green, 10% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Sleep Dagger | Put an enemy to sleep. |
-| 2 — Smoke Bomb | Enter stealth. |
-| 3 — Fixation | Repeated shots build damage. |
-| 4 — Bullet Dance | Fire rapidly at enemies around you. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/haze/1-sleep-dagger.png" alt="Sleep Dagger" width="36"> 1 — Sleep Dagger | Put an enemy to sleep. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/haze/2-smoke-bomb.png" alt="Smoke Bomb" width="36"> 2 — Smoke Bomb | Enter stealth. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/haze/3-fixation.png" alt="Fixation" width="36"> 3 — Fixation | Repeated shots build damage. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/haze/4-bullet-dance.png" alt="Bullet Dance" width="36"> 4 — Bullet Dance | Fire rapidly at enemies around you. |
 
 **Combat:** Track targets with sustained fire, exploit openings and disengage before being pinned.
 

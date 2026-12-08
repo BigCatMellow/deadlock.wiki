@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Celeste — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/celeste/card.png" alt="Celeste" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Burst / energy projectile. Magazine: 8 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 10% orange, 25% green, 65% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Light Eater | Mark enemies for damage and lifesteal. |
-| 2 — Dazzling Trick | Barrier that punishes attackers when broken. |
-| 3 — Radiant Daggers | Delayed light strike that builds Spirit damage. |
-| 4 — Shining Wonder | Bouncing orb that slows enemies. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/celeste/1-light-eater.png" alt="Light Eater" width="36"> 1 — Light Eater | Mark enemies for damage and lifesteal. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/celeste/2-dazzling-trick.png" alt="Dazzling Trick" width="36"> 2 — Dazzling Trick | Barrier that punishes attackers when broken. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/celeste/3-radiant-daggers.png" alt="Radiant Daggers" width="36"> 3 — Radiant Daggers | Delayed light strike that builds Spirit damage. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/celeste/4-shining-wonder.png" alt="Shining Wonder" width="36"> 4 — Shining Wonder | Bouncing orb that slows enemies. |
 
 **Combat:** Use movement and bouncing projectiles to pressure from unusual angles.
 

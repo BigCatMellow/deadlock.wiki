@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Solomon — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/solomon/card.png" alt="Solomon" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Projectile launcher. Magazine: 8 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 5% orange, 20% green, 75% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Setup Bishop | Place and move diagonal damage zones. |
-| 2 — Kingside Knight | Shield and reposition an ally or yourself. |
-| 3 — Rook Battery | Send bouncing rooks that immobilize. |
-| 4 — Develop Queen | Deploy the queen to control and damage enemies in its area. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/solomon/1-setup-bishop.png" alt="Setup Bishop" width="36"> 1 — Setup Bishop | Place and move diagonal damage zones. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/solomon/2-kingside-knight.png" alt="Kingside Knight" width="36"> 2 — Kingside Knight | Shield and reposition an ally or yourself. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/solomon/3-rook-battery.png" alt="Rook Battery" width="36"> 3 — Rook Battery | Send bouncing rooks that immobilize. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/solomon/4-develop-queen.png" alt="Develop Queen" width="36"> 4 — Develop Queen | Deploy the queen to control and damage enemies in its area. |
 
 **Combat:** Use chess-themed control to establish favorable positioning and compound ability pressure.
 

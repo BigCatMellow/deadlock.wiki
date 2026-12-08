@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Mirage — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/mirage/card.png" alt="Mirage" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Pistol / marksman sidearm. Magazine: 16 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 55% orange, 15% green, 30% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Fire Scarabs | Steal health and weaken enemy damage. |
-| 2 — Dust Devil | Whirl through enemies and gain bullet evasion. |
-| 3 — Djinn's Mark | Accumulate marks and trigger their damage. |
-| 4 — Traveler | Teleport to a map location with a barrier. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mirage/1-fire-scarabs.png" alt="Fire Scarabs" width="36"> 1 — Fire Scarabs | Steal health and weaken enemy damage. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mirage/2-dust-devil.png" alt="Dust Devil" width="36"> 2 — Dust Devil | Whirl through enemies and gain bullet evasion. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mirage/3-djinn-s-mark.png" alt="Djinn&#x27;s Mark" width="36"> 3 — Djinn's Mark | Accumulate marks and trigger their damage. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mirage/4-traveler.png" alt="Traveler" width="36"> 4 — Traveler | Teleport to a map location with a barrier. |
 
 **Combat:** Build marks through shooting, use burst opportunities and move to favorable fights.
 

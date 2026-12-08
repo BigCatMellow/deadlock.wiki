@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Lane movement and map control
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/environment/street.jpg" alt="Deadlock city street" width="840">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [Previous: Souls and the economy](Souls-and-the-economy) · [Guide contents](Guide) · [Next: Movement and controls](Movement-and-controls)
 
 ### 4.1 Function of a lane

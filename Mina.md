@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Mina — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/mina/card.png" alt="Mina" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Light pistol. Magazine: 12 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 15% orange, 30% green, 55% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Rake | Close-range offensive ability. Check current tooltip. |
-| 2 — Sanguine Retreat | Briefly become untargetable and reposition. |
-| 3 — Love Bites | Ability hits build a Spirit burst while bullets add Spirit damage. |
-| 4 — Nox Nostra | Release silencing bats. Bites grow the swarm. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mina/1-rake.png" alt="Rake" width="36"> 1 — Rake | Close-range offensive ability. Check current tooltip. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mina/2-sanguine-retreat.png" alt="Sanguine Retreat" width="36"> 2 — Sanguine Retreat | Briefly become untargetable and reposition. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mina/3-love-bites.png" alt="Love Bites" width="36"> 3 — Love Bites | Ability hits build a Spirit burst while bullets add Spirit damage. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mina/4-nox-nostra.png" alt="Nox Nostra" width="36"> 4 — Nox Nostra | Release silencing bats. Bites grow the swarm. |
 
 **Combat:** Use repeated shots and ability pressure together rather than treating them separately.
 

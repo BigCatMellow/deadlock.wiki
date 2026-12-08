@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Venator — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/venator/card.png" alt="Venator" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Automatic crossbow / carbine. Magazine: 33 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 55% orange, 30% green, 15% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Consecrating Grenade | Burn enemies and cut healing. |
-| 2 — Gutshot | Knock enemies back with a shotgun. |
-| 3 — Hex-Lined Snap Trap | Immobilize and reveal a target. |
-| 4 — Ira Domini | Load three powerful stakes with a finishing shot. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/venator/1-consecrating-grenade.png" alt="Consecrating Grenade" width="36"> 1 — Consecrating Grenade | Burn enemies and cut healing. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/venator/2-gutshot.png" alt="Gutshot" width="36"> 2 — Gutshot | Knock enemies back with a shotgun. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/venator/3-hex-lined-snap-trap.png" alt="Hex-Lined Snap Trap" width="36"> 3 — Hex-Lined Snap Trap | Immobilize and reveal a target. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/venator/4-ira-domini.png" alt="Ira Domini" width="36"> 4 — Ira Domini | Load three powerful stakes with a finishing shot. |
 
 **Combat:** Use consistent carbine fire and combat tools to maintain pressure.
 

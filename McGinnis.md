@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # McGinnis — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/mcginnis/card.png" alt="McGinnis" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Minigun / LMG. Magazine: 66 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 15% orange, 30% green, 55% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Mini Turret | Deploy a Spirit-damage turret. |
-| 2 — Medicinal Specter | Place an allied healing zone. |
-| 3 — Spectral Wall | Divide terrain with a wall. |
-| 4 — Heavy Barrage | Target an area with a rocket volley. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mcginnis/1-mini-turret.png" alt="Mini Turret" width="36"> 1 — Mini Turret | Deploy a Spirit-damage turret. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mcginnis/2-medicinal-specter.png" alt="Medicinal Specter" width="36"> 2 — Medicinal Specter | Place an allied healing zone. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mcginnis/3-spectral-wall.png" alt="Spectral Wall" width="36"> 3 — Spectral Wall | Divide terrain with a wall. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mcginnis/4-heavy-barrage.png" alt="Heavy Barrage" width="36"> 4 — Heavy Barrage | Target an area with a rocket volley. |
 
 **Combat:** Establish territory with deployables and sustained fire. Make enemies fight into your setup.
 

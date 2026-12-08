@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Game modes and objectives
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/environment/amber.jpg" alt="Amber shrine in Deadlock" width="840">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [Previous: Start here](Start-here) · [Guide contents](Guide) · [Next: Souls and the economy](Souls-and-the-economy)
 
 ### 2.1 Standard mode

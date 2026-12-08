@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Movement and controls
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/environment/blue.jpg" alt="Blue shrine in Deadlock" width="840">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [Previous: Lane movement and map control](Lane-movement-and-map-control) · [Guide contents](Guide) · [Next: Items and build colors](Items-and-build-colors)
 
 These are the default PC controls from the earlier reference. Check Settings before you use them.

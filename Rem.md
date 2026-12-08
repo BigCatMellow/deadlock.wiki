@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Rem — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/rem/card.png" alt="Rem" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Unconventional projectile. Magazine: 13 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 5% orange, 40% green, 55% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Pillow Toss | Throw a pillow to disrupt enemies. |
-| 2 — Tag Along | Attach to and support an ally. |
-| 3 — Lil Helpers | Summon helpful companions. |
-| 4 — Naptime | Channel a gaze that eventually puts enemies to sleep. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/rem/1-pillow-toss.png" alt="Pillow Toss" width="36"> 1 — Pillow Toss | Throw a pillow to disrupt enemies. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/rem/2-tag-along.png" alt="Tag Along" width="36"> 2 — Tag Along | Attach to and support an ally. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/rem/3-lil-helpers.png" alt="Lil Helpers" width="36"> 3 — Lil Helpers | Summon helpful companions. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/rem/4-naptime.png" alt="Naptime" width="36"> 4 — Naptime | Channel a gaze that eventually puts enemies to sleep. |
 
 **Combat:** Stay close enough to support allies and keep protective or disruptive tools available.
 

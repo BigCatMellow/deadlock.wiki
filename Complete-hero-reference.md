@@ -7,53 +7,56 @@ The following table contains all 44 heroes from the earlier guide. Magazine capa
 
 | Hero | Weapon feel | Magazine | Primary | Secondary | Situational | Playstyle |
 |---|---|---:|---|---|---|---|
-| Abrams | Shotgun | 9 | Green | Orange | Purple | Durable close-range brawler |
-| Apollo | Projectile / spreadshot | 15 | Purple | Green | Orange | Ability-oriented combat |
-| Baba | Heavy multi-projectile weapon | 15 | Purple | Green | Orange | Heavy artillery |
-| Bebop | Beam | 66 | Purple | Green | Orange | Hooks, bombs and displacement |
-| Billy | Close-range automatic | 30 | Green | Orange | Purple | Aggressive brawler |
-| Calico | Rapid spreadshot | 12 | Purple | Green | Orange | Mobile assassin |
-| Celeste | Burst / energy projectile | 8 | Purple | Green | Orange | Bouncing attacks and aerial play |
-| Deadman Danny | Rocket-style launcher | 14 | Purple | Green | Orange | Aerial explosive combat |
-| Drifter | Spreadshot | 12 | Orange | Green | Purple | Close-range pressure |
-| Dynamo | Energy pistol | 20 | Purple | Green | Orange | Healing, teleportation and control |
-| Graves | Short-range energy weapon | 40 | Purple | Orange | Green | Ability-driven damage |
-| Grey Talon | Bow / marksman | 17 | Purple | Green | Orange | Ranged precision |
-| Haze | Dual SMGs | 25 | Orange | Green | Purple | Stealth and automatic gunfire |
-| Holliday | Revolver | 8 | Orange | Purple | Green | Trick shots and displacement |
-| Infernus | SMG / rapid automatic | 27 | Purple | Orange | Green | Burn damage through shooting |
-| Ivy | SMG / automatic carbine | 33 | Purple | Green | Orange | Flexible gunplay and support |
-| Kelvin | Heavy projectile carbine | 14 | Purple | Green | Orange | Healing and battlefield control |
-| Lady Geist | Heavy pistol | 9 | Purple | Green | Orange | Ability-oriented combat |
-| Lash | Burst rifle | 29 | Purple | Green | Orange | Aerial movement and disruption |
-| McGinnis | Minigun / LMG | 66 | Purple | Green | Orange | Turrets, walls and sustained fire |
-| Mina | Light pistol | 12 | Purple | Green | Orange | Hit-driven Spirit damage |
-| Mirage | Pistol / marksman sidearm | 16 | Orange | Purple | Green | Marks, movement and burst |
-| Mo & Krill | Automatic spreadshot | 25 | Purple | Green | Orange | Close-range control |
-| Nurse Harrow | Syringe projectile rifle | 11 | Purple | Green | Orange | Combat medic |
-| Paige | Projectile launcher | 14 | Purple | Green | Orange | Shields, buffs and control |
-| Paradox | Burst rifle | 40 | Purple | Orange | Green | Time and positioning manipulation |
-| Pocket | Shotgun | 11 | Purple | Green | Orange | Burst damage and escapes |
-| Rat King | Spread-fire heavy weapon | 26 | Green | Orange | Purple | Close-range pressure |
-| Rem | Unconventional projectile | 13 | Purple | Green | Orange | Attached support and utility |
-| Seven | Burst rifle | 29 | Purple | Green | Orange | Electrified gunfire and AoE |
-| Shiv | Shotgun | 10 | Purple | Green | Orange | Brawling and executions |
-| Silver | Tight spread / long range | 7 | Green | Orange | Purple | Transformation and mixed combat |
-| Sinclair | Burst projectile rifle | 16 | Purple | Green | Orange | Tricks, transformations, copied ults |
-| Solomon | Projectile launcher | 8 | Purple | Green | Orange | Chess-inspired control |
-| The Doorman | Precision sidearm | 8 | Purple | Green | Orange | Portals, displacements and traps |
-| Venator | Automatic crossbow / carbine | 33 | Orange | Green | Purple | Weapon-focused combat |
-| Victor | Automatic staple gun / pistol | 24 | Purple | Green | Orange | Durable combat |
-| Vindicta | DMR / sniper-like | 19 | Orange | Green | Purple | Ranged precision and flight |
-| Violet | Precision projectile | 15 | Purple | Green | Orange | Ability-oriented combat |
-| Viscous | Goo projectile carbine | 20 | Purple | Green | Orange | Physics, rescue and disruption |
-| Vyper | SMG | 24 | Orange | Green | Purple | Sliding, automatic fire and poison |
-| Warden | Heavy automatic carbine | 17 | Orange | Green | Purple | Aggressive all-rounder |
-| Wraith | SMG / automatic carbine | 52 | Orange | Purple | Green | Gunfire generates cards |
-| Yamato | Shuriken spreadshot | 12 | Purple | Green | Orange | Mobile sword-based combat |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/abrams/icon.png" alt="Abrams" width="40"> [Abrams](Abrams) | Shotgun | 9 | Green | Orange | Purple | Durable close-range brawler |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/apollo/icon.png" alt="Apollo" width="40"> [Apollo](Apollo) | Projectile / spreadshot | 15 | Purple | Green | Orange | Ability-oriented combat |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/baba/icon.png" alt="Baba" width="40"> [Baba](Baba) | Heavy multi-projectile weapon | 15 | Purple | Green | Orange | Heavy artillery |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/bebop/icon.png" alt="Bebop" width="40"> [Bebop](Bebop) | Beam | 66 | Purple | Green | Orange | Hooks, bombs and displacement |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/billy/icon.png" alt="Billy" width="40"> [Billy](Billy) | Close-range automatic | 30 | Green | Orange | Purple | Aggressive brawler |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/calico/icon.png" alt="Calico" width="40"> [Calico](Calico) | Rapid spreadshot | 12 | Purple | Green | Orange | Mobile assassin |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/celeste/icon.png" alt="Celeste" width="40"> [Celeste](Celeste) | Burst / energy projectile | 8 | Purple | Green | Orange | Bouncing attacks and aerial play |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/deadman-danny/icon.png" alt="Deadman Danny" width="40"> [Deadman Danny](Deadman-Danny) | Rocket-style launcher | 14 | Purple | Green | Orange | Aerial explosive combat |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/drifter/icon.png" alt="Drifter" width="40"> [Drifter](Drifter) | Spreadshot | 12 | Orange | Green | Purple | Close-range pressure |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/dynamo/icon.png" alt="Dynamo" width="40"> [Dynamo](Dynamo) | Energy pistol | 20 | Purple | Green | Orange | Healing, teleportation and control |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/graves/icon.png" alt="Graves" width="40"> [Graves](Graves) | Short-range energy weapon | 40 | Purple | Orange | Green | Ability-driven damage |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/grey-talon/icon.png" alt="Grey Talon" width="40"> [Grey Talon](Grey-Talon) | Bow / marksman | 17 | Purple | Green | Orange | Ranged precision |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/haze/icon.png" alt="Haze" width="40"> [Haze](Haze) | Dual SMGs | 25 | Orange | Green | Purple | Stealth and automatic gunfire |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/holliday/icon.png" alt="Holliday" width="40"> [Holliday](Holliday) | Revolver | 8 | Orange | Purple | Green | Trick shots and displacement |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/infernus/icon.png" alt="Infernus" width="40"> [Infernus](Infernus) | SMG / rapid automatic | 27 | Purple | Orange | Green | Burn damage through shooting |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/ivy/icon.png" alt="Ivy" width="40"> [Ivy](Ivy) | SMG / automatic carbine | 33 | Purple | Green | Orange | Flexible gunplay and support |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/kelvin/icon.png" alt="Kelvin" width="40"> [Kelvin](Kelvin) | Heavy projectile carbine | 14 | Purple | Green | Orange | Healing and battlefield control |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/lady-geist/icon.png" alt="Lady Geist" width="40"> [Lady Geist](Lady-Geist) | Heavy pistol | 9 | Purple | Green | Orange | Ability-oriented combat |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/lash/icon.png" alt="Lash" width="40"> [Lash](Lash) | Burst rifle | 29 | Purple | Green | Orange | Aerial movement and disruption |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/mcginnis/icon.png" alt="McGinnis" width="40"> [McGinnis](McGinnis) | Minigun / LMG | 66 | Purple | Green | Orange | Turrets, walls and sustained fire |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/mina/icon.png" alt="Mina" width="40"> [Mina](Mina) | Light pistol | 12 | Purple | Green | Orange | Hit-driven Spirit damage |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/mirage/icon.png" alt="Mirage" width="40"> [Mirage](Mirage) | Pistol / marksman sidearm | 16 | Orange | Purple | Green | Marks, movement and burst |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/mo-krill/icon.png" alt="Mo &amp; Krill" width="40"> [Mo & Krill](Mo-and-Krill) | Automatic spreadshot | 25 | Purple | Green | Orange | Close-range control |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/nurse-harrow/icon.png" alt="Nurse Harrow" width="40"> [Nurse Harrow](Nurse-Harrow) | Syringe projectile rifle | 11 | Purple | Green | Orange | Combat medic |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/paige/icon.png" alt="Paige" width="40"> [Paige](Paige) | Projectile launcher | 14 | Purple | Green | Orange | Shields, buffs and control |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/paradox/icon.png" alt="Paradox" width="40"> [Paradox](Paradox) | Burst rifle | 40 | Purple | Orange | Green | Time and positioning manipulation |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/pocket/icon.png" alt="Pocket" width="40"> [Pocket](Pocket) | Shotgun | 11 | Purple | Green | Orange | Burst damage and escapes |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/rat-king/icon.png" alt="Rat King" width="40"> [Rat King](Rat-King) | Spread-fire heavy weapon | 26 | Green | Orange | Purple | Close-range pressure |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/rem/icon.png" alt="Rem" width="40"> [Rem](Rem) | Unconventional projectile | 13 | Purple | Green | Orange | Attached support and utility |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/seven/icon.png" alt="Seven" width="40"> [Seven](Seven) | Burst rifle | 29 | Purple | Green | Orange | Electrified gunfire and AoE |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/shiv/icon.png" alt="Shiv" width="40"> [Shiv](Shiv) | Shotgun | 10 | Purple | Green | Orange | Brawling and executions |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/silver/icon.png" alt="Silver" width="40"> [Silver](Silver) | Tight spread / long range | 7 | Green | Orange | Purple | Transformation and mixed combat |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/sinclair/icon.png" alt="Sinclair" width="40"> [Sinclair](Sinclair) | Burst projectile rifle | 16 | Purple | Green | Orange | Tricks, transformations, copied ults |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/solomon/icon.png" alt="Solomon" width="40"> [Solomon](Solomon) | Projectile launcher | 8 | Purple | Green | Orange | Chess-inspired control |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/the-doorman/icon.png" alt="The Doorman" width="40"> [The Doorman](The-Doorman) | Precision sidearm | 8 | Purple | Green | Orange | Portals, displacements and traps |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/venator/icon.png" alt="Venator" width="40"> [Venator](Venator) | Automatic crossbow / carbine | 33 | Orange | Green | Purple | Weapon-focused combat |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/victor/icon.png" alt="Victor" width="40"> [Victor](Victor) | Automatic staple gun / pistol | 24 | Purple | Green | Orange | Durable combat |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/vindicta/icon.png" alt="Vindicta" width="40"> [Vindicta](Vindicta) | DMR / sniper-like | 19 | Orange | Green | Purple | Ranged precision and flight |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/violet/icon.png" alt="Violet" width="40"> [Violet](Violet) | Precision projectile | 15 | Purple | Green | Orange | Ability-oriented combat |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/viscous/icon.png" alt="Viscous" width="40"> [Viscous](Viscous) | Goo projectile carbine | 20 | Purple | Green | Orange | Physics, rescue and disruption |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/vyper/icon.png" alt="Vyper" width="40"> [Vyper](Vyper) | SMG | 24 | Orange | Green | Purple | Sliding, automatic fire and poison |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/warden/icon.png" alt="Warden" width="40"> [Warden](Warden) | Heavy automatic carbine | 17 | Orange | Green | Purple | Aggressive all-rounder |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/wraith/icon.png" alt="Wraith" width="40"> [Wraith](Wraith) | SMG / automatic carbine | 52 | Orange | Purple | Green | Gunfire generates cards |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/yamato/icon.png" alt="Yamato" width="40"> [Yamato](Yamato) | Shuriken spreadshot | 12 | Purple | Green | Orange | Mobile sword-based combat |
 
 ---
 
 Reference revision: December 8, 2026. Historical game data. Check current game tooltips. [Complete source guide](https://github.com/BigCatMellow/deadlock/blob/main/docs/Deadlock_STE_Guide.md).
 
 [Previous: Development and release](Development-and-release) · [Guide contents](Guide) · [Next: Individual hero builds](Individual-hero-builds)
+
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*

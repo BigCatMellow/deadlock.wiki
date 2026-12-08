@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Vyper — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/vyper/card.png" alt="Vyper" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: SMG. Magazine: 24 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 50% orange, 35% green, 15% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Screwjab Dagger | Stack damage and slowing daggers. |
-| 2 — Lethal Venom | Apply delayed missing-health damage. |
-| 3 — Slither | Slide farther and steer more freely. |
-| 4 — Petrifying Bola | Disable a direct-hit target while blocking most damage. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/vyper/1-screwjab-dagger.png" alt="Screwjab Dagger" width="36"> 1 — Screwjab Dagger | Stack damage and slowing daggers. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/vyper/2-lethal-venom.png" alt="Lethal Venom" width="36"> 2 — Lethal Venom | Apply delayed missing-health damage. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/vyper/3-slither.png" alt="Slither" width="36"> 3 — Slither | Slide farther and steer more freely. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/vyper/4-petrifying-bola.png" alt="Petrifying Bola" width="36"> 4 — Petrifying Bola | Disable a direct-hit target while blocking most damage. |
 
 **Combat:** Maintain slide-and-shoot pressure with fire rate and sustain.
 

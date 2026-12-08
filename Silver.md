@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Silver — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/silver/card.png" alt="Silver" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Tight spread / long range. Magazine: 7 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 30% orange, 55% green, 15% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Slam Fire | Reload and temporarily accelerate gunfire. |
-| 2 — Boot Kick | Kick targets. Check current tooltip for details. |
-| 3 — Entangling Bola | Restrict enemy movement. |
-| 4 — Lycan Curse | Transform into a werewolf with a different abilities. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/silver/1-slam-fire.png" alt="Slam Fire" width="36"> 1 — Slam Fire | Reload and temporarily accelerate gunfire. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/silver/2-boot-kick.png" alt="Boot Kick" width="36"> 2 — Boot Kick | Kick targets. Check current tooltip for details. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/silver/3-entangling-bola.png" alt="Entangling Bola" width="36"> 3 — Entangling Bola | Restrict enemy movement. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/silver/4-lycan-curse.png" alt="Lycan Curse" width="36"> 4 — Lycan Curse | Transform into a werewolf with a different abilities. |
 
 **Combat:** Use the gun and transformation windows to change how you pressure enemies.
 

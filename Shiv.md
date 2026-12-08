@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Shiv — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/shiv/card.png" alt="Shiv" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Shotgun. Magazine: 10 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 15% orange, 30% green, 55% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Serrated Knives | Stack bleeding with thrown knives. |
-| 2 — Slice and Dice | Dash through targets and reduce Spirit resistance. |
-| 3 — Bloodletting | Defer incoming damage and clear some of it. |
-| 4 — Killing Blow | Execute weakened enemies and chain kills. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/shiv/1-serrated-knives.png" alt="Serrated Knives" width="36"> 1 — Serrated Knives | Stack bleeding with thrown knives. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/shiv/2-slice-and-dice.png" alt="Slice and Dice" width="36"> 2 — Slice and Dice | Dash through targets and reduce Spirit resistance. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/shiv/3-bloodletting.png" alt="Bloodletting" width="36"> 3 — Bloodletting | Defer incoming damage and clear some of it. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/shiv/4-killing-blow.png" alt="Killing Blow" width="36"> 4 — Killing Blow | Execute weakened enemies and chain kills. |
 
 **Combat:** Trade with abilities, survive the brawl and capitalize on weakened targets.
 

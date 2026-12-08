@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Apollo — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/apollo/card.png" alt="Apollo" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Projectile / spreadshot. Magazine: 15 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 15% orange, 30% green, 55% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Disengaging Sigil | Retreat behind a slowing explosion. |
-| 2 — Riposte | Deflect attacks and counter with a dash. |
-| 3 — Flawless Advance | Time successive lunging sword strikes. |
-| 4 — Itani Lo Sahn | Disable and slash targets in a delayed attack. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/apollo/1-disengaging-sigil.png" alt="Disengaging Sigil" width="36"> 1 — Disengaging Sigil | Retreat behind a slowing explosion. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/apollo/2-riposte.png" alt="Riposte" width="36"> 2 — Riposte | Deflect attacks and counter with a dash. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/apollo/3-flawless-advance.png" alt="Flawless Advance" width="36"> 3 — Flawless Advance | Time successive lunging sword strikes. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/apollo/4-itani-lo-sahn.png" alt="Itani Lo Sahn" width="36"> 4 — Itani Lo Sahn | Disable and slash targets in a delayed attack. |
 
 **Combat:** Use ability pressure and continue the attack with close-range weapon shots.
 

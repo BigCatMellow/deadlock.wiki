@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Kelvin — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/kelvin/card.png" alt="Kelvin" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Heavy projectile carbine. Magazine: 14 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 5% orange, 30% green, 65% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Frost Grenade | Slow enemies and heal allies with upgrades. |
-| 2 — Ice Path | Create an elevated route. |
-| 3 — Arctic Beam | Track enemies with slowing ice. |
-| 4 — Frozen Shelter | Enclose an area and heal protected allies. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/kelvin/1-frost-grenade.png" alt="Frost Grenade" width="36"> 1 — Frost Grenade | Slow enemies and heal allies with upgrades. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/kelvin/2-ice-path.png" alt="Ice Path" width="36"> 2 — Ice Path | Create an elevated route. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/kelvin/3-arctic-beam.png" alt="Arctic Beam" width="36"> 3 — Arctic Beam | Track enemies with slowing ice. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/kelvin/4-frozen-shelter.png" alt="Frozen Shelter" width="36"> 4 — Frozen Shelter | Enclose an area and heal protected allies. |
 
 **Combat:** Slow pursuit, heal allies and use shelter to divide fights.
 

@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Paige — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/paige/card.png" alt="Paige" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Projectile launcher. Magazine: 14 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 5% orange, 25% green, 70% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Bookwyrm | Send a dragon along a burning path. |
-| 2 — Plot Armor | Shield an ally and empower their gun. |
-| 3 — Captivating Read | Delayed area immobilization. |
-| 4 — Rallying Charge | Send a long-range wave that heals friends and damages enemies. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/paige/1-bookwyrm.png" alt="Bookwyrm" width="36"> 1 — Bookwyrm | Send a dragon along a burning path. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/paige/2-plot-armor.png" alt="Plot Armor" width="36"> 2 — Plot Armor | Shield an ally and empower their gun. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/paige/3-captivating-read.png" alt="Captivating Read" width="36"> 3 — Captivating Read | Delayed area immobilization. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/paige/4-rallying-charge.png" alt="Rallying Charge" width="36"> 4 — Rallying Charge | Send a long-range wave that heals friends and damages enemies. |
 
 **Combat:** Shield or empower allies and restrict enemy movement before they can finish attacks.
 

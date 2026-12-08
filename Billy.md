@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Billy — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/billy/card.png" alt="Billy" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Close-range automatic. Magazine: 30 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 30% orange, 55% green, 15% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Bashdown | Bat slam and knockup. |
-| 2 — Rising Ram | Charge and launch a target. |
-| 3 — Blasted | Melee replenishes ammunition and applies wrecked. |
-| 4 — Chain Gang | Chain enemies and pull them inward. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/billy/1-bashdown.png" alt="Bashdown" width="36"> 1 — Bashdown | Bat slam and knockup. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/billy/2-rising-ram.png" alt="Rising Ram" width="36"> 2 — Rising Ram | Charge and launch a target. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/billy/3-blasted.png" alt="Blasted" width="36"> 3 — Blasted | Melee replenishes ammunition and applies wrecked. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/billy/4-chain-gang.png" alt="Chain Gang" width="36"> 4 — Chain Gang | Chain enemies and pull them inward. |
 
 **Combat:** Close distance, pressure with gunfire and survive the return damage.
 

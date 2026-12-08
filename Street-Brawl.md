@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Street Brawl
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/environment/hideout.jpg" alt="Deadlock hideout environment" width="840">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [Previous: Items and build colors](Items-and-build-colors) · [Guide contents](Guide) · [Next: Hero selection](Hero-selection)
 
 ### 7.1 Round procedure

@@ -1,6 +1,10 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Rat King — Build and abilities
 
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/rat-king/card.png" alt="Rat King" width="240">
+
+*Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
+
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)
 
 Weapon: Spread-fire heavy weapon. Magazine: 26 rounds (historical).
@@ -9,10 +13,10 @@ Build target: 30% orange, 55% green, 15% purple.
 
 | Ability | Function |
 |---|---|
-| 1 — Scrap Grenade | Throw a repeatedly exploding grenade. |
-| 2 — Rat Swarm | Attach rats that erode bullet resistance. |
-| 3 — Royal Pestments | Improve durability and return some incoming bullet pressure. |
-| 4 — Rule, Ratannia! | Plant a banner that strengthens allies and knocks up enemies with a sewer eruption. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/rat-king/1-scrap-grenade.png" alt="Scrap Grenade" width="36"> 1 — Scrap Grenade | Throw a repeatedly exploding grenade. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/rat-king/2-rat-swarm.png" alt="Rat Swarm" width="36"> 2 — Rat Swarm | Attach rats that erode bullet resistance. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/rat-king/3-royal-pestments.png" alt="Royal Pestments" width="36"> 3 — Royal Pestments | Improve durability and return some incoming bullet pressure. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/rat-king/4-rule-ratannia.png" alt="Rule, Ratannia!" width="36"> 4 — Rule, Ratannia! | Plant a banner that strengthens allies and knocks up enemies with a sewer eruption. |
 
 **Combat:** Maintain close-range pressure with a durable build that lets you stay engaged.
 
