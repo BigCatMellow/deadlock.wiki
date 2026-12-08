@@ -2,6 +2,7 @@
 ### Navigation
 
 - [Home](Home)
+- [MOBA Fundamentals](MOBA-Fundamentals)
 - [Complete guide](Guide)
 - [Hero directory (44 heroes)](Individual-hero-builds)
 - [Items](Item-reference)
