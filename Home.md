@@ -3,7 +3,7 @@
 
 **An unofficial gameplay reference for Deadlock.** Learn the game, choose a hero, and make better decisions during a match.
 
-[Start the gameplay guide](Gameplay-Guide) · [Browse all hero builds](Gameplay-19-Individual-hero-builds) · [Find an item](Gameplay-20-Item-reference)
+[Start the gameplay guide](Guide) · [Browse all hero builds](Individual-hero-builds) · [Find an item](Item-reference)
 
 | 22 chapters | 44 hero builds | 173 item references |
 | :---: | :---: | :---: |
@@ -14,11 +14,11 @@ New to MOBAs? Read these pages in order. You do not need to know every hero or i
 
 | Step | Read | What you learn |
 | --- | --- | --- |
-| 1 | [Start here](Gameplay-01-Start-here) | Select a hero and learn the basic tasks. |
-| 2 | [Game modes and objectives](Gameplay-02-Game-modes-and-objectives) | Learn how a team wins. |
-| 3 | [Souls and the economy](Gameplay-03-Souls-and-the-economy) | Collect resources and buy upgrades. |
-| 4 | [Lane movement and map control](Gameplay-04-Lane-movement-and-map-control) | Learn when to stay in a lane and when to move. |
-| 5 | [Movement and controls](Gameplay-05-Movement-and-controls) | Practice movement, shooting, and escape. |
+| 1 | [Start here](Start-here) | Select a hero and learn the basic tasks. |
+| 2 | [Game modes and objectives](Game-modes-and-objectives) | Learn how a team wins. |
+| 3 | [Souls and the economy](Souls-and-the-economy) | Collect resources and buy upgrades. |
+| 4 | [Lane movement and map control](Lane-movement-and-map-control) | Learn when to stay in a lane and when to move. |
+| 5 | [Movement and controls](Movement-and-controls) | Practice movement, shooting, and escape. |
 
 > **Basic rule:** Collect souls, protect friendly structures, and check the minimap. Move to another lane for a specific purpose.
 
@@ -26,11 +26,11 @@ New to MOBAs? Read these pages in order. You do not need to know every hero or i
 
 | Learn and fight | Choose and build |
 | --- | --- |
-| [![Three lanes and moving soul orbs](https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/lanes.svg)](Gameplay-04-Lane-movement-and-map-control) | [![Orange weapon, green vitality and purple spirit symbols](https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/builds.svg)](Gameplay-06-Items-and-build-colors) |
-| [Lane movement and map control](Gameplay-04-Lane-movement-and-map-control) | [Items and build colors](Gameplay-06-Items-and-build-colors) |
-| [Street Brawl](Gameplay-07-Street-Brawl) | [Hero selection](Gameplay-08-Hero-selection) |
-| [Practice and evaluation](Gameplay-15-Practice-and-evaluation) | [Weapon types](Gameplay-09-Weapon-types) |
-| [Healers and support heroes](Gameplay-11-Healers-and-support-heroes) | [All hero builds](Gameplay-19-Individual-hero-builds) |
+| [![Three lanes and moving soul orbs](https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/lanes.svg)](Lane-movement-and-map-control) | [![Orange weapon, green vitality and purple spirit symbols](https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/builds.svg)](Items-and-build-colors) |
+| [Lane movement and map control](Lane-movement-and-map-control) | [Items and build colors](Items-and-build-colors) |
+| [Street Brawl](Street-Brawl) | [Hero selection](Hero-selection) |
+| [Practice and evaluation](Practice-and-evaluation) | [Weapon types](Weapon-types) |
+| [Healers and support heroes](Healers-and-support-heroes) | [All hero builds](Individual-hero-builds) |
 
 ## Featured heroes
 
@@ -38,21 +38,21 @@ These are suggested heroes to try. The list is not a ranking of hero strength.
 
 | Hero | Why try this hero? |
 | --- | --- |
-| [Wraith](Gameplay-Hero-Wraith) | Use automatic gunfire and cards. |
-| [Seven](Gameplay-Hero-Seven) | Use burst fire and electrical attacks. |
-| [Paradox](Gameplay-Hero-Paradox) | Change enemy positions and control fights. |
-| [Ivy](Gameplay-Hero-Ivy) | Shoot enemies and help allies. |
-| [Kelvin](Gameplay-Hero-Kelvin) | Slow enemies and protect allies. |
-| [Holliday](Gameplay-Hero-Holliday) | Use precision shots and unusual movement. |
+| [Wraith](Wraith) | Use automatic gunfire and cards. |
+| [Seven](Seven) | Use burst fire and electrical attacks. |
+| [Paradox](Paradox) | Change enemy positions and control fights. |
+| [Ivy](Ivy) | Shoot enemies and help allies. |
+| [Kelvin](Kelvin) | Slow enemies and protect allies. |
+| [Holliday](Holliday) | Use precision shots and unusual movement. |
 
-[Compare weapon types](Gameplay-09-Weapon-types) · [Read the complete hero reference](Gameplay-18-Complete-hero-reference)
+[Compare weapon types](Weapon-types) · [Read the complete hero reference](Complete-hero-reference)
 
 ## Quick reference
 
-- [All 22 chapters](Gameplay-Guide)
-- [Item reference](Gameplay-20-Item-reference)
-- [Definitions of game terms](Gameplay-21-Definitions)
-- [Sources and verification](Gameplay-22-Sources-and-verification)
+- [All 22 chapters](Guide)
+- [Item reference](Item-reference)
+- [Definitions of game terms](Definitions)
+- [Sources and verification](Sources-and-verification)
 - [Deadlock Companion repository](https://github.com/BigCatMellow/deadlock)
 
 ## About this guide
