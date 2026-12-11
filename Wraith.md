@@ -9,7 +9,7 @@
 
 Weapon: SMG / automatic carbine. Magazine: 52 rounds (historical).
 
-Build target: 40% orange, 20% green, 40% purple.
+Build purpose: Support the combat goal below. Adjust purchases for the threats in your match.
 
 | Ability | Function |
 |---|---|
@@ -22,6 +22,15 @@ Build target: 40% orange, 20% green, 40% purple.
 
 **Counterplay:** If burst or disables stop your loop, take Reactive Barrier, Dispel Magic or resistance.
 
+### Learn in stages
+
+- **First goal:** Shoot and use cards while keeping Project Mind available for escape.
+- **Common mistake:** Teleport into an enemy group before checking whether allies can help.
+- **Add next:** Use Telekinesis on a target that you and a nearby ally can damage.
+- **Readiness check:** You can complete the basic shooting-and-card cycle while noticing your escape route.
+
+Repeat the first goal across matches. Keep advanced combinations optional while you learn.
+
 | Item group | Items to consider |
 |---|---|
 | Early | Rapid Rounds, Extended Magazine, Extra Charge |
@@ -32,6 +41,6 @@ Build target: 40% orange, 20% green, 40% purple.
 
 ---
 
-Reference revision: December 8, 2026. Historical game data. Check current game tooltips. [Complete source guide](https://github.com/BigCatMellow/deadlock/blob/main/docs/Deadlock_STE_Guide.md).
+Learning guidance revised: December 11, 2026. Game-data reference: December 8, 2026. Historical game data. Check current game tooltips. [Complete source guide](https://github.com/BigCatMellow/deadlock/blob/main/docs/Deadlock_STE_Guide.md).
 
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)

@@ -9,7 +9,7 @@
 
 Weapon: Automatic crossbow / carbine. Magazine: 33 rounds (historical).
 
-Build target: 55% orange, 30% green, 15% purple.
+Build purpose: Support the combat goal below. Adjust purchases for the threats in your match.
 
 | Ability | Function |
 |---|---|
@@ -32,6 +32,6 @@ Build target: 55% orange, 30% green, 15% purple.
 
 ---
 
-Reference revision: December 8, 2026. Historical game data. Check current game tooltips. [Complete source guide](https://github.com/BigCatMellow/deadlock/blob/main/docs/Deadlock_STE_Guide.md).
+Learning guidance revised: December 11, 2026. Game-data reference: December 8, 2026. Historical game data. Check current game tooltips. [Complete source guide](https://github.com/BigCatMellow/deadlock/blob/main/docs/Deadlock_STE_Guide.md).
 
 [All hero builds](Individual-hero-builds) · [Guide contents](Guide) · [Items](Item-reference)

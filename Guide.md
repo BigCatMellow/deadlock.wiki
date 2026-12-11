@@ -13,11 +13,14 @@ This document uses short sentences, direct instructions, and consistent terms. I
 
 Deadlock is in development. Valve can change the rules, heroes, items, and controls. If this document and the game give different information, use the information in the game. The statistics in this document are historical. The build recommendations are suggestions, not proven optimal builds.
 
+Choose one task from [the learning path](Start-here#12-learn-the-game). Use the other chapters when you need more detail.
+
 ## Contents
 
 ### Learn the game
 
 - [Start here](Start-here)
+- [Practice goals and readiness checks](Practice-and-evaluation)
 - [Game modes and objectives](Game-modes-and-objectives)
 - [Souls and the economy](Souls-and-the-economy)
 - [Lane movement and map control](Lane-movement-and-map-control)
@@ -33,11 +36,10 @@ Deadlock is in development. Valve can change the rules, heroes, items, and contr
 - [Healers and support heroes](Healers-and-support-heroes)
 - [Spirit heroes and fun mechanics](Spirit-heroes-and-fun-mechanics)
 
-### Preferences and practice
+### Preferences and comparisons
 
 - [Personal hero assessment](Personal-hero-assessment)
 - [Hero tiers and win rates](Hero-tiers-and-win-rates)
-- [Practice and evaluation](Practice-and-evaluation)
 
 ### Game access and development
 
@@ -101,4 +103,4 @@ Deadlock is in development. Valve can change the rules, heroes, items, and contr
 
 ---
 
-[Complete source guide](https://github.com/BigCatMellow/deadlock/blob/main/docs/Deadlock_STE_Guide.md). Source blob: `d82d74cd71feadfcefc810034d697b44ab41b844`.
+[Complete source guide](https://github.com/BigCatMellow/deadlock/blob/main/docs/Deadlock_STE_Guide.md). Source blob: `8b106790e033e332e78843cf68638ae6c465e905`.
