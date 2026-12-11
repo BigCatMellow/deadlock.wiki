@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Ivy — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/ivy/card.png" alt="Ivy" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/ivy/card.png" alt="Ivy" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/ivy.svg" alt="Ivy" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/ivy/1-entangling-thorns.png" alt="Entangling Thorns" width="36"> 1 — Entangling Thorns | Create a damaging control zone. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/ivy/2-kudzu-connection.png" alt="Kudzu Connection" width="36"> 2 — Kudzu Connection | Link with allies to share combat benefits. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/ivy/3-stone-form.png" alt="Stone Form" width="36"> 3 — Stone Form | Become stone and stun on landing. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/ivy/4-air-drop.png" alt="Air Drop" width="36"> 4 — Air Drop | Fly and transport an ally or offensive payload. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/ivy/1-entangling-thorns.svg" alt="Entangling Thorns" width="40"> 1 — Entangling Thorns | Create a damaging control zone. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/ivy/2-kudzu-connection.svg" alt="Kudzu Connection" width="40"> 2 — Kudzu Connection | Link with allies to share combat benefits. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/ivy/3-stone-form.svg" alt="Stone Form" width="40"> 3 — Stone Form | Become stone and stun on landing. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/ivy/4-air-drop.svg" alt="Air Drop" width="40"> 4 — Air Drop | Fly and transport an ally or offensive payload. |
 
 **Combat:** Shoot while supporting allies. Alternate between area pressure, protection and movement.
 

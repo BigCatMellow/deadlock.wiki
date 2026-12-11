@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Paradox — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/paradox/card.png" alt="Paradox" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/paradox/card.png" alt="Paradox" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/paradox.svg" alt="Paradox" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/paradox/1-pulse-grenade.png" alt="Pulse Grenade" width="36"> 1 — Pulse Grenade | Pulse damage and slow in a growing area. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/paradox/2-time-wall.png" alt="Time Wall" width="36"> 2 — Time Wall | Pause hostile projectiles and empower friendly shots. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/paradox/3-kinetic-carbine.png" alt="Kinetic Carbine" width="36"> 3 — Kinetic Carbine | Charge a weapon-scaled Spirit shot that stops time. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/paradox/4-paradoxical-swap.png" alt="Paradoxical Swap" width="36"> 4 — Paradoxical Swap | Trade positions with a target enemy. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/paradox/1-pulse-grenade.svg" alt="Pulse Grenade" width="40"> 1 — Pulse Grenade | Pulse damage and slow in a growing area. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/paradox/2-time-wall.svg" alt="Time Wall" width="40"> 2 — Time Wall | Pause hostile projectiles and empower friendly shots. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/paradox/3-kinetic-carbine.svg" alt="Kinetic Carbine" width="40"> 3 — Kinetic Carbine | Charge a weapon-scaled Spirit shot that stops time. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/paradox/4-paradoxical-swap.svg" alt="Paradoxical Swap" width="40"> 4 — Paradoxical Swap | Trade positions with a target enemy. |
 
 **Combat:** Land controlled bursts, use Carbine and walls, then swap only into safe situations.
 

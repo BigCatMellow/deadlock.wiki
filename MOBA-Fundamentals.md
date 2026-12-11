@@ -17,6 +17,8 @@ Learn the reason for an advanced play before copying its execution. Check that t
 
 For example, a coordinated team can follow a catch with damage. If your allies are elsewhere, the same catch may leave you fighting alone.
 
+Sections 4–14 expand when you need them. The opening foundations and learning curriculum remain visible.
+
 ## Contents
 
 | Part | Subject |
@@ -190,6 +192,9 @@ See [Souls and the economy](Souls-and-the-economy).
 
 ## Part 4 — The laning phase
 
+<details>
+<summary>Open this reference section</summary>
+
 ### 15. Laning
 
 Laning is the phase when players primarily operate in their assigned lanes. Collect souls, prevent enemy income, protect your Guardian, and prepare for later phases. You can win a lane without killing an enemy hero.
@@ -246,7 +251,12 @@ Freezing works differently in different MOBAs. Deadlock does not necessarily per
 
 Clear the enemy wave if it is safe. Your wave advances. The enemy must respond or risk losing resources and structure health. Use this time to purchase an item, farm a camp, or help an ally. **Tempo** is an advantage in time and initiative.
 
+</details>
+
 ## Part 5 — Movement between lanes
+
+<details>
+<summary>Open this reference section</summary>
 
 ### 22. Rotation
 
@@ -294,7 +304,12 @@ Create favorable conditions before you attack.
 
 See [Lane movement and map control](Lane-movement-and-map-control).
 
+</details>
+
 ## Part 6 — Heroes and team roles
+
+<details>
+<summary>Open this reference section</summary>
 
 ### 26. Roles
 
@@ -338,7 +353,12 @@ In an unfavorable matchup, change your tactics. Collect resources safely until y
 
 See [Hero selection](Hero-selection).
 
+</details>
+
 ## Part 7 — Items and progression
+
+<details>
+<summary>Open this reference section</summary>
 
 ### 31. Builds
 
@@ -423,7 +443,12 @@ A power spike is a significant increase in effectiveness. Examples include an im
 
 See [Items and build colors](Items-and-build-colors) and [Item reference](Item-reference).
 
+</details>
+
 ## Part 8 — Combat
+
+<details>
+<summary>Open this reference section</summary>
 
 ### 40. Damage types
 
@@ -521,7 +546,12 @@ A parry is a defensive action that can counter a melee attack and temporarily di
 
 See [Movement and controls](Movement-and-controls).
 
+</details>
+
 ## Part 9 — Match phases and objectives
+
+<details>
+<summary>Open this reference section</summary>
 
 ### 49. Early, middle, and late game
 
@@ -572,7 +602,12 @@ Defeat the Mid-Boss to make the Rejuvenator available. The enemy can contest the
 | Map pressure | Threats that cause enemies to respond in different areas. |
 | Siege | Repeatedly apply pressure to a defended structure. |
 
+</details>
+
 ## Part 10 — Macro and micro
+
+<details>
+<summary>Open this reference section</summary>
 
 ### 55. Two types of skill
 
@@ -608,7 +643,12 @@ Map control is the ability to operate in an area and prevent enemies from operat
 
 Split pushing means applying pressure in a separate lane while allies operate elsewhere. Five allies can apply pressure in mid while one ally attacks a side lane. The enemy must respond or accept possible structure damage. Do not split push if enemies can easily kill you or if allies cannot safely operate without you.
 
+</details>
+
 ## Part 11 — Team fights
+
+<details>
+<summary>Open this reference section</summary>
 
 ### 60. Purpose of team fights
 
@@ -659,7 +699,12 @@ Possible objectives include a Walker, the base, Mid-Boss, or territory. **Conver
 
 Do not return alone. **Trickling** is the arrival of allies separately, which can cause additional deaths. Wait for sufficient allies, protect your base, collect safe resources, and find a better opportunity.
 
+</details>
+
 ## Part 12 — Play from behind
+
+<details>
+<summary>Open this reference section</summary>
 
 ### 66. Play from behind
 
@@ -677,7 +722,12 @@ Turtling means using defensive positions to decrease risk while you recover. It 
 
 Five enemies attack your left Walker. Only three allies are available. A direct attack can cause three more deaths. Consider defending a more important structure, pushing a different lane, or collecting safe resources. Accept a small loss when necessary to prevent a larger one.
 
+</details>
+
 ## Part 13 — Make decisions
+
+<details>
+<summary>Open this reference section</summary>
 
 ### 70. What must I do now?
 
@@ -717,7 +767,12 @@ Do not move without a purpose. After each action, examine the new conditions. Se
 
 Every action has a purpose. Each action gives information or resources for the next action.
 
+</details>
+
 ## Part 14 — Terminology
+
+<details>
+<summary>Open this reference section</summary>
 
 ### 73. Communication and player slang
 
@@ -759,6 +814,8 @@ Every action has a purpose. Each action gives information or resources for the n
 | Diff | Informal comparison of player effectiveness. |
 
 See also [Definitions](Definitions).
+
+</details>
 
 ## Part 15 — Learn Deadlock
 

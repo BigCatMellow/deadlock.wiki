@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Solomon — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/solomon/card.png" alt="Solomon" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/solomon/card.png" alt="Solomon" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/solomon.svg" alt="Solomon" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/solomon/1-setup-bishop.png" alt="Setup Bishop" width="36"> 1 — Setup Bishop | Place and move diagonal damage zones. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/solomon/2-kingside-knight.png" alt="Kingside Knight" width="36"> 2 — Kingside Knight | Shield and reposition an ally or yourself. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/solomon/3-rook-battery.png" alt="Rook Battery" width="36"> 3 — Rook Battery | Send bouncing rooks that immobilize. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/solomon/4-develop-queen.png" alt="Develop Queen" width="36"> 4 — Develop Queen | Deploy the queen to control and damage enemies in its area. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/solomon/1-setup-bishop.svg" alt="Setup Bishop" width="40"> 1 — Setup Bishop | Place and move diagonal damage zones. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/solomon/2-kingside-knight.svg" alt="Kingside Knight" width="40"> 2 — Kingside Knight | Shield and reposition an ally or yourself. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/solomon/3-rook-battery.svg" alt="Rook Battery" width="40"> 3 — Rook Battery | Send bouncing rooks that immobilize. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/solomon/4-develop-queen.svg" alt="Develop Queen" width="40"> 4 — Develop Queen | Deploy the queen to control and damage enemies in its area. |
 
 **Combat:** Use chess-themed control to establish favorable positioning and compound ability pressure.
 

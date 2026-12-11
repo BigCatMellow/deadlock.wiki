@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Holliday — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/holliday/card.png" alt="Holliday" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/holliday/card.png" alt="Holliday" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/holliday.svg" alt="Holliday" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/holliday/1-powder-keg.png" alt="Powder Keg" width="36"> 1 — Powder Keg | Deploy explosive barrels for trick shots. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/holliday/2-bounce-pad.png" alt="Bounce Pad" width="36"> 2 — Bounce Pad | Launch players upward. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/holliday/3-crackshot.png" alt="Crackshot" width="36"> 3 — Crackshot | Reward precise headshots. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/holliday/4-spirit-lasso.png" alt="Spirit Lasso" width="36"> 4 — Spirit Lasso | Capture and reposition an opponent. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/holliday/1-powder-keg.svg" alt="Powder Keg" width="40"> 1 — Powder Keg | Deploy explosive barrels for trick shots. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/holliday/2-bounce-pad.svg" alt="Bounce Pad" width="40"> 2 — Bounce Pad | Launch players upward. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/holliday/3-crackshot.svg" alt="Crackshot" width="40"> 3 — Crackshot | Reward precise headshots. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/holliday/4-spirit-lasso.svg" alt="Spirit Lasso" width="40"> 4 — Spirit Lasso | Capture and reposition an opponent. |
 
 **Combat:** Create trick-shot opportunities with barrels, movement and precision fire.
 

@@ -1,7 +1,7 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Deadlock — Gameplay guide
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/promotional/hero_capsule.jpg" alt="Official Deadlock promotional illustration" width="840">
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/9ebcb66ef2753215b059f4648301427dd769c5ad/docs/wiki/art/startup-splash/city-panorama.jpg" alt="Deadlock city panorama" width="840">
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 

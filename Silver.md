@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Silver — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/silver/card.png" alt="Silver" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/silver/card.png" alt="Silver" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/silver.svg" alt="Silver" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/silver/1-slam-fire.png" alt="Slam Fire" width="36"> 1 — Slam Fire | Reload and temporarily accelerate gunfire. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/silver/2-boot-kick.png" alt="Boot Kick" width="36"> 2 — Boot Kick | Kick targets. Check current tooltip for details. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/silver/3-entangling-bola.png" alt="Entangling Bola" width="36"> 3 — Entangling Bola | Restrict enemy movement. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/silver/4-lycan-curse.png" alt="Lycan Curse" width="36"> 4 — Lycan Curse | Transform into a werewolf with a different abilities. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/silver/1-slam-fire.svg" alt="Slam Fire" width="40"> 1 — Slam Fire | Reload and temporarily accelerate gunfire. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/silver/2-boot-kick.svg" alt="Boot Kick" width="40"> 2 — Boot Kick | Kick targets. Check current tooltip for details. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/silver/3-entangling-bola.svg" alt="Entangling Bola" width="40"> 3 — Entangling Bola | Restrict enemy movement. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/silver/4-lycan-curse.svg" alt="Lycan Curse" width="40"> 4 — Lycan Curse | Transform into a werewolf with a different abilities. |
 
 **Combat:** Use the gun and transformation windows to change how you pressure enemies.
 

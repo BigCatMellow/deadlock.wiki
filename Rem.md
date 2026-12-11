@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Rem — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/rem/card.png" alt="Rem" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/rem/card.png" alt="Rem" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/rem.svg" alt="Rem" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/rem/1-pillow-toss.png" alt="Pillow Toss" width="36"> 1 — Pillow Toss | Throw a pillow to disrupt enemies. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/rem/2-tag-along.png" alt="Tag Along" width="36"> 2 — Tag Along | Attach to and support an ally. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/rem/3-lil-helpers.png" alt="Lil Helpers" width="36"> 3 — Lil Helpers | Summon helpful companions. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/rem/4-naptime.png" alt="Naptime" width="36"> 4 — Naptime | Channel a gaze that eventually puts enemies to sleep. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/rem/1-pillow-toss.svg" alt="Pillow Toss" width="40"> 1 — Pillow Toss | Throw a pillow to disrupt enemies. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/rem/2-tag-along.svg" alt="Tag Along" width="40"> 2 — Tag Along | Attach to and support an ally. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/rem/3-lil-helpers.svg" alt="Lil Helpers" width="40"> 3 — Lil Helpers | Summon helpful companions. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/rem/4-naptime.svg" alt="Naptime" width="40"> 4 — Naptime | Channel a gaze that eventually puts enemies to sleep. |
 
 **Combat:** Stay close enough to support allies and keep protective or disruptive tools available.
 

@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Victor — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/victor/card.png" alt="Victor" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/victor/card.png" alt="Victor" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/victor.svg" alt="Victor" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/victor/1-pain-battery.png" alt="Pain Battery" width="36"> 1 — Pain Battery | Convert accumulated damage into shocking bolts. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/victor/2-jumpstart.png" alt="Jumpstart" width="36"> 2 — Jumpstart | Spend health for regeneration and speed. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/victor/3-aura-of-suffering.png" alt="Aura of Suffering" width="36"> 3 — Aura of Suffering | Damage yourself and nearby enemies. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/victor/4-shocking-reanimation.png" alt="Shocking Reanimation" width="36"> 4 — Shocking Reanimation | Revive after lethal damage with an area stun. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/victor/1-pain-battery.svg" alt="Pain Battery" width="40"> 1 — Pain Battery | Convert accumulated damage into shocking bolts. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/victor/2-jumpstart.svg" alt="Jumpstart" width="40"> 2 — Jumpstart | Spend health for regeneration and speed. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/victor/3-aura-of-suffering.svg" alt="Aura of Suffering" width="40"> 3 — Aura of Suffering | Damage yourself and nearby enemies. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/victor/4-shocking-reanimation.svg" alt="Shocking Reanimation" width="40"> 4 — Shocking Reanimation | Revive after lethal damage with an area stun. |
 
 **Combat:** Combine durable close-range combat and ability pressure. Avoid getting isolated.
 

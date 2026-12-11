@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Yamato — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/yamato/card.png" alt="Yamato" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/yamato/card.png" alt="Yamato" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/yamato.svg" alt="Yamato" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/yamato/1-power-slash.png" alt="Power Slash" width="36"> 1 — Power Slash | Charge a sword strike. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/yamato/2-flying-slash.png" alt="Flying Slash" width="36"> 2 — Flying Slash | Grapple toward an enemy. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/yamato/3-crimson-slash.png" alt="Crimson Slash" width="36"> 3 — Crimson Slash | Slash and heal from hero hits. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/yamato/4-shadow-transformation.png" alt="Shadow Transformation" width="36"> 4 — Shadow Transformation | Refresh abilities and gain defensive power. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/yamato/1-power-slash.svg" alt="Power Slash" width="40"> 1 — Power Slash | Charge a sword strike. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/yamato/2-flying-slash.svg" alt="Flying Slash" width="40"> 2 — Flying Slash | Grapple toward an enemy. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/yamato/3-crimson-slash.svg" alt="Crimson Slash" width="40"> 3 — Crimson Slash | Slash and heal from hero hits. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/yamato/4-shadow-transformation.svg" alt="Shadow Transformation" width="40"> 4 — Shadow Transformation | Refresh abilities and gain defensive power. |
 
 **Combat:** Use mobility to enter, land ability burst and reset or disengage.
 

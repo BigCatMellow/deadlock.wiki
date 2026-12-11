@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Bebop — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/bebop/card.png" alt="Bebop" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/bebop/card.png" alt="Bebop" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/bebop.svg" alt="Bebop" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/bebop/1-exploding-uppercut.png" alt="Exploding Uppercut" width="36"> 1 — Exploding Uppercut | Launch enemies or allies. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/bebop/2-sticky-bomb.png" alt="Sticky Bomb" width="36"> 2 — Sticky Bomb | Attach a delayed explosive that grows with hits. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/bebop/3-grapple-arm.png" alt="Grapple Arm" width="36"> 3 — Grapple Arm | Pull a target toward you. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/bebop/4-hyper-beam.png" alt="Hyper Beam" width="36"> 4 — Hyper Beam | Channel a damaging slowing beam. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/bebop/1-exploding-uppercut.svg" alt="Exploding Uppercut" width="40"> 1 — Exploding Uppercut | Launch enemies or allies. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/bebop/2-sticky-bomb.svg" alt="Sticky Bomb" width="40"> 2 — Sticky Bomb | Attach a delayed explosive that grows with hits. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/bebop/3-grapple-arm.svg" alt="Grapple Arm" width="40"> 3 — Grapple Arm | Pull a target toward you. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/bebop/4-hyper-beam.svg" alt="Hyper Beam" width="40"> 4 — Hyper Beam | Channel a damaging slowing beam. |
 
 **Combat:** Create picks with displacement, then layer bombs and beam damage.
 

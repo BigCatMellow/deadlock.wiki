@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Lady Geist — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/lady-geist/card.png" alt="Lady Geist" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/lady-geist/card.png" alt="Lady Geist" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/lady-geist.svg" alt="Lady Geist" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/lady-geist/1-essence-bomb.png" alt="Essence Bomb" width="36"> 1 — Essence Bomb | Spend health on an explosive area attack. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/lady-geist/2-life-drain.png" alt="Life Drain" width="36"> 2 — Life Drain | Transfer health through a tether. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/lady-geist/3-malice.png" alt="Malice" width="36"> 3 — Malice | Trade health for stacking damage vulnerability. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/lady-geist/4-soul-exchange.png" alt="Soul Exchange" width="36"> 4 — Soul Exchange | Swap health with an opponent. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/lady-geist/1-essence-bomb.svg" alt="Essence Bomb" width="40"> 1 — Essence Bomb | Spend health on an explosive area attack. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/lady-geist/2-life-drain.svg" alt="Life Drain" width="40"> 2 — Life Drain | Transfer health through a tether. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/lady-geist/3-malice.svg" alt="Malice" width="40"> 3 — Malice | Trade health for stacking damage vulnerability. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/lady-geist/4-soul-exchange.svg" alt="Soul Exchange" width="40"> 4 — Soul Exchange | Swap health with an opponent. |
 
 **Combat:** Apply ability damage while managing health and using weapon shots between casts.
 

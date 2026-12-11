@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Violet — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/violet/card.png" alt="Violet" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/violet/card.png" alt="Violet" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/violet.svg" alt="Violet" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/violet/1-living-ink.png" alt="Living Ink" width="36"> 1 — Living Ink | Refresh Flow State by casting other abilities. See tooltip for active details. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/violet/2-flow-state.png" alt="Flow State" width="36"> 2 — Flow State | Paint a trail that aids allies and damages enemies. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/violet/3-still-life.png" alt="Still Life" width="36"> 3 — Still Life | Sketch enemies to stun and earn permanent stats. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/violet/4-abstract-landscape.png" alt="Abstract Landscape" width="36"> 4 — Abstract Landscape | Create an obscuring zone that punishes exiting enemies. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/violet/1-living-ink.svg" alt="Living Ink" width="40"> 1 — Living Ink | Refresh Flow State by casting other abilities. See tooltip for active details. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/violet/2-flow-state.svg" alt="Flow State" width="40"> 2 — Flow State | Paint a trail that aids allies and damages enemies. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/violet/3-still-life.svg" alt="Still Life" width="40"> 3 — Still Life | Sketch enemies to stun and earn permanent stats. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/violet/4-abstract-landscape.svg" alt="Abstract Landscape" width="40"> 4 — Abstract Landscape | Create an obscuring zone that punishes exiting enemies. |
 
 **Combat:** Play deliberate precision shots alongside ability pressure.
 

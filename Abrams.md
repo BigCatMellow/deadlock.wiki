@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Abrams — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/abrams/card.png" alt="Abrams" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/abrams/card.png" alt="Abrams" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/abrams.svg" alt="Abrams" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/abrams/1-siphon-life.png" alt="Siphon Life" width="36"> 1 — Siphon Life | Drain nearby enemies to recover health. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/abrams/2-shoulder-charge.png" alt="Shoulder Charge" width="36"> 2 — Shoulder Charge | Drive enemies into walls to stun them. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/abrams/3-infernal-resilience.png" alt="Infernal Resilience" width="36"> 3 — Infernal Resilience | Recover a portion of damage taken. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/abrams/4-seismic-impact.png" alt="Seismic Impact" width="36"> 4 — Seismic Impact | Leap and slam to stun a group. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/abrams/1-siphon-life.svg" alt="Siphon Life" width="40"> 1 — Siphon Life | Drain nearby enemies to recover health. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/abrams/2-shoulder-charge.svg" alt="Shoulder Charge" width="40"> 2 — Shoulder Charge | Drive enemies into walls to stun them. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/abrams/3-infernal-resilience.svg" alt="Infernal Resilience" width="40"> 3 — Infernal Resilience | Recover a portion of damage taken. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/abrams/4-seismic-impact.svg" alt="Seismic Impact" width="40"> 4 — Seismic Impact | Leap and slam to stun a group. |
 
 **Combat:** Fight in close range, attack, then recover health during combat.
 

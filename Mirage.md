@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Mirage — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/mirage/card.png" alt="Mirage" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/mirage/card.png" alt="Mirage" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/mirage.svg" alt="Mirage" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mirage/1-fire-scarabs.png" alt="Fire Scarabs" width="36"> 1 — Fire Scarabs | Steal health and weaken enemy damage. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mirage/2-dust-devil.png" alt="Dust Devil" width="36"> 2 — Dust Devil | Whirl through enemies and gain bullet evasion. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mirage/3-djinn-s-mark.png" alt="Djinn&#x27;s Mark" width="36"> 3 — Djinn's Mark | Accumulate marks and trigger their damage. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mirage/4-traveler.png" alt="Traveler" width="36"> 4 — Traveler | Teleport to a map location with a barrier. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/mirage/1-fire-scarabs.svg" alt="Fire Scarabs" width="40"> 1 — Fire Scarabs | Steal health and weaken enemy damage. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/mirage/2-dust-devil.svg" alt="Dust Devil" width="40"> 2 — Dust Devil | Whirl through enemies and gain bullet evasion. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/mirage/3-djinn-s-mark.svg" alt="Djinn&#x27;s Mark" width="40"> 3 — Djinn's Mark | Accumulate marks and trigger their damage. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/mirage/4-traveler.svg" alt="Traveler" width="40"> 4 — Traveler | Teleport to a map location with a barrier. |
 
 **Combat:** Build marks through shooting, use burst opportunities and move to favorable fights.
 

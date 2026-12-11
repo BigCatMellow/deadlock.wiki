@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Vindicta — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/vindicta/card.png" alt="Vindicta" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/vindicta/card.png" alt="Vindicta" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/vindicta.svg" alt="Vindicta" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/vindicta/1-stake.png" alt="Stake" width="36"> 1 — Stake | Tether enemies to an area. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/vindicta/2-flight.png" alt="Flight" width="36"> 2 — Flight | Fly and enhance gunfire. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/vindicta/3-crow-familiar.png" alt="Crow Familiar" width="36"> 3 — Crow Familiar | Bleed enemies and reduce bullet resistance. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/vindicta/4-assassinate.png" alt="Assassinate" width="36"> 4 — Assassinate | Charge a scoped finishing shot. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/vindicta/1-stake.svg" alt="Stake" width="40"> 1 — Stake | Tether enemies to an area. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/vindicta/2-flight.svg" alt="Flight" width="40"> 2 — Flight | Fly and enhance gunfire. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/vindicta/3-crow-familiar.svg" alt="Crow Familiar" width="40"> 3 — Crow Familiar | Bleed enemies and reduce bullet resistance. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/vindicta/4-assassinate.svg" alt="Assassinate" width="40"> 4 — Assassinate | Charge a scoped finishing shot. |
 
 **Combat:** Find safe long sightlines and exploit precision shot opportunities.
 

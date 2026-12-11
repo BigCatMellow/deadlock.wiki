@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Wraith — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/wraith/card.png" alt="Wraith" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/wraith/card.png" alt="Wraith" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/wraith.svg" alt="Wraith" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/wraith/1-card-trick.png" alt="Card Trick" width="36"> 1 — Card Trick | Generate suit-dependent cards through weapon damage. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/wraith/2-project-mind.png" alt="Project Mind" width="36"> 2 — Project Mind | Teleport to a chosen position. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/wraith/3-full-auto.png" alt="Full Auto" width="36"> 3 — Full Auto | Boost fire rate and add Spirit damage. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/wraith/4-telekinesis.png" alt="Telekinesis" width="36"> 4 — Telekinesis | Lift and slam an enemy at a chosen location. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/wraith/1-card-trick.svg" alt="Card Trick" width="40"> 1 — Card Trick | Generate suit-dependent cards through weapon damage. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/wraith/2-project-mind.svg" alt="Project Mind" width="40"> 2 — Project Mind | Teleport to a chosen position. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/wraith/3-full-auto.svg" alt="Full Auto" width="40"> 3 — Full Auto | Boost fire rate and add Spirit damage. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/wraith/4-telekinesis.svg" alt="Telekinesis" width="40"> 4 — Telekinesis | Lift and slam an enemy at a chosen location. |
 
 **Combat:** Shoot to generate cards, spend cards for pressure and keep teleport for escape.
 

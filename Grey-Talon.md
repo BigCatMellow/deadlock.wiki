@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Grey Talon — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/grey-talon/card.png" alt="Grey Talon" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/grey-talon/card.png" alt="Grey Talon" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/grey-talon.svg" alt="Grey Talon" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/grey-talon/1-charged-shot.png" alt="Charged Shot" width="36"> 1 — Charged Shot | Release a charged long-range projectile. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/grey-talon/2-rain-of-arrows.png" alt="Rain of Arrows" width="36"> 2 — Rain of Arrows | Jump and fire enhanced arrows. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/grey-talon/3-spirit-snare.png" alt="Spirit Snare" width="36"> 3 — Spirit Snare | Place a movement-restricting trap. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/grey-talon/4-guided-owl.png" alt="Guided Owl" width="36"> 4 — Guided Owl | Steer an explosive spirit owl. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/grey-talon/1-charged-shot.svg" alt="Charged Shot" width="40"> 1 — Charged Shot | Release a charged long-range projectile. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/grey-talon/2-rain-of-arrows.svg" alt="Rain of Arrows" width="40"> 2 — Rain of Arrows | Jump and fire enhanced arrows. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/grey-talon/3-spirit-snare.svg" alt="Spirit Snare" width="40"> 3 — Spirit Snare | Place a movement-restricting trap. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/grey-talon/4-guided-owl.svg" alt="Guided Owl" width="40"> 4 — Guided Owl | Steer an explosive spirit owl. |
 
 **Combat:** Play ranged precision, layering charged abilities and weapon shots.
 

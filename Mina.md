@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Mina — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/mina/card.png" alt="Mina" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/mina/card.png" alt="Mina" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/mina.svg" alt="Mina" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mina/1-rake.png" alt="Rake" width="36"> 1 — Rake | Close-range offensive ability. Check current tooltip. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mina/2-sanguine-retreat.png" alt="Sanguine Retreat" width="36"> 2 — Sanguine Retreat | Briefly become untargetable and reposition. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mina/3-love-bites.png" alt="Love Bites" width="36"> 3 — Love Bites | Ability hits build a Spirit burst while bullets add Spirit damage. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/mina/4-nox-nostra.png" alt="Nox Nostra" width="36"> 4 — Nox Nostra | Release silencing bats. Bites grow the swarm. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/mina/1-rake.svg" alt="Rake" width="40"> 1 — Rake | Close-range offensive ability. Check current tooltip. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/mina/2-sanguine-retreat.svg" alt="Sanguine Retreat" width="40"> 2 — Sanguine Retreat | Briefly become untargetable and reposition. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/mina/3-love-bites.svg" alt="Love Bites" width="40"> 3 — Love Bites | Ability hits build a Spirit burst while bullets add Spirit damage. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/mina/4-nox-nostra.svg" alt="Nox Nostra" width="40"> 4 — Nox Nostra | Release silencing bats. Bites grow the swarm. |
 
 **Combat:** Use repeated shots and ability pressure together rather than treating them separately.
 

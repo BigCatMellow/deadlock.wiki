@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Seven — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/seven/card.png" alt="Seven" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/seven/card.png" alt="Seven" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/seven.svg" alt="Seven" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/seven/1-lightning-ball.png" alt="Lightning Ball" width="36"> 1 — Lightning Ball | Send a moving area-damage orb. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/seven/2-static-charge.png" alt="Static Charge" width="36"> 2 — Static Charge | Apply a delayed area stun. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/seven/3-power-surge.png" alt="Power Surge" width="36"> 3 — Power Surge | Add bouncing electrical damage to weapon bursts. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/seven/4-storm-cloud.png" alt="Storm Cloud" width="36"> 4 — Storm Cloud | Channel a large electrical storm. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/seven/1-lightning-ball.svg" alt="Lightning Ball" width="40"> 1 — Lightning Ball | Send a moving area-damage orb. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/seven/2-static-charge.svg" alt="Static Charge" width="40"> 2 — Static Charge | Apply a delayed area stun. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/seven/3-power-surge.svg" alt="Power Surge" width="40"> 3 — Power Surge | Add bouncing electrical damage to weapon bursts. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/seven/4-storm-cloud.svg" alt="Storm Cloud" width="40"> 4 — Storm Cloud | Channel a large electrical storm. |
 
 **Combat:** Apply electrical area pressure and use enhanced burst gunfire between casts.
 

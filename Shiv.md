@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Shiv — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/shiv/card.png" alt="Shiv" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/shiv/card.png" alt="Shiv" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/shiv.svg" alt="Shiv" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/shiv/1-serrated-knives.png" alt="Serrated Knives" width="36"> 1 — Serrated Knives | Stack bleeding with thrown knives. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/shiv/2-slice-and-dice.png" alt="Slice and Dice" width="36"> 2 — Slice and Dice | Dash through targets and reduce Spirit resistance. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/shiv/3-bloodletting.png" alt="Bloodletting" width="36"> 3 — Bloodletting | Defer incoming damage and clear some of it. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/shiv/4-killing-blow.png" alt="Killing Blow" width="36"> 4 — Killing Blow | Execute weakened enemies and chain kills. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/shiv/1-serrated-knives.svg" alt="Serrated Knives" width="40"> 1 — Serrated Knives | Stack bleeding with thrown knives. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/shiv/2-slice-and-dice.svg" alt="Slice and Dice" width="40"> 2 — Slice and Dice | Dash through targets and reduce Spirit resistance. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/shiv/3-bloodletting.svg" alt="Bloodletting" width="40"> 3 — Bloodletting | Defer incoming damage and clear some of it. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/shiv/4-killing-blow.svg" alt="Killing Blow" width="40"> 4 — Killing Blow | Execute weakened enemies and chain kills. |
 
 **Combat:** Trade with abilities, survive the brawl and capitalize on weakened targets.
 

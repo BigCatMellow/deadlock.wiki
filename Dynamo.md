@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Dynamo — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/dynamo/card.png" alt="Dynamo" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/dynamo/card.png" alt="Dynamo" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/dynamo.svg" alt="Dynamo" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/dynamo/1-kinetic-pulse.png" alt="Kinetic Pulse" width="36"> 1 — Kinetic Pulse | Ground wave knocks targets upward. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/dynamo/2-quantum-entanglement.png" alt="Quantum Entanglement" width="36"> 2 — Quantum Entanglement | Teleport yourself or nearby allies. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/dynamo/3-rejuvenating-aurora.png" alt="Rejuvenating Aurora" width="36"> 3 — Rejuvenating Aurora | Channel group healing. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/dynamo/4-singularity.png" alt="Singularity" width="36"> 4 — Singularity | Pull and stun enemies in a black hole. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/dynamo/1-kinetic-pulse.svg" alt="Kinetic Pulse" width="40"> 1 — Kinetic Pulse | Ground wave knocks targets upward. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/dynamo/2-quantum-entanglement.svg" alt="Quantum Entanglement" width="40"> 2 — Quantum Entanglement | Teleport yourself or nearby allies. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/dynamo/3-rejuvenating-aurora.svg" alt="Rejuvenating Aurora" width="40"> 3 — Rejuvenating Aurora | Channel group healing. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/dynamo/4-singularity.svg" alt="Singularity" width="40"> 4 — Singularity | Pull and stun enemies in a black hole. |
 
 **Combat:** Keep healing and relocation available. Save major control for grouped opponents.
 

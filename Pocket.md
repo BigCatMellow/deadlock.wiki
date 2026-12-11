@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Pocket — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/pocket/card.png" alt="Pocket" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/pocket/card.png" alt="Pocket" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/pocket.svg" alt="Pocket" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/pocket/1-barrage.png" alt="Barrage" width="36"> 1 — Barrage | Land projectiles to build damage amplification. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/pocket/2-flying-cloak.png" alt="Flying Cloak" width="36"> 2 — Flying Cloak | Send a cloak and teleport to it. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/pocket/3-enchanter-s-satchel.png" alt="Enchanter&#x27;s Satchel" width="36"> 3 — Enchanter's Satchel | Hide in a suitcase and burst on exit. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/pocket/4-affliction.png" alt="Affliction" width="36"> 4 — Affliction | Apply nonlethal damage over time. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/pocket/1-barrage.svg" alt="Barrage" width="40"> 1 — Barrage | Land projectiles to build damage amplification. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/pocket/2-flying-cloak.svg" alt="Flying Cloak" width="40"> 2 — Flying Cloak | Send a cloak and teleport to it. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/pocket/3-enchanter-s-satchel.svg" alt="Enchanter&#x27;s Satchel" width="40"> 3 — Enchanter's Satchel | Hide in a suitcase and burst on exit. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/pocket/4-affliction.svg" alt="Affliction" width="40"> 4 — Affliction | Apply nonlethal damage over time. |
 
 **Combat:** Burst at close range and use escape tools to reset for the next engagement.
 

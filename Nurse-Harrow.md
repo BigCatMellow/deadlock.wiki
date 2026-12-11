@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Nurse Harrow — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/nurse-harrow/card.png" alt="Nurse Harrow" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/nurse-harrow/card.png" alt="Nurse Harrow" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/nurse-harrow.svg" alt="Nurse Harrow" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/nurse-harrow/1-leech-therapy.png" alt="Leech Therapy" width="36"> 1 — Leech Therapy | Apply damaging leeches that shorten buffs. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/nurse-harrow/2-wretched-vapors.png" alt="Wretched Vapors" width="36"> 2 — Wretched Vapors | Accelerate an ally while delaying incoming damage. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/nurse-harrow/3-healing-needles.png" alt="Healing Needles" width="36"> 3 — Healing Needles | Shoot healing syringes. Damage replenishes charges. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/nurse-harrow/4-lurking-terrors.png" alt="Lurking Terrors" width="36"> 4 — Lurking Terrors | Channel fear and restrict movement. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/nurse-harrow/1-leech-therapy.svg" alt="Leech Therapy" width="40"> 1 — Leech Therapy | Apply damaging leeches that shorten buffs. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/nurse-harrow/2-wretched-vapors.svg" alt="Wretched Vapors" width="40"> 2 — Wretched Vapors | Accelerate an ally while delaying incoming damage. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/nurse-harrow/3-healing-needles.svg" alt="Healing Needles" width="40"> 3 — Healing Needles | Shoot healing syringes. Damage replenishes charges. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/nurse-harrow/4-lurking-terrors.svg" alt="Lurking Terrors" width="40"> 4 — Lurking Terrors | Channel fear and restrict movement. |
 
 **Combat:** Alternate damaging enemies with healing allies. Position for both lines of fire.
 

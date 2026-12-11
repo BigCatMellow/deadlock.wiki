@@ -18,6 +18,9 @@ Choose one main goal before a match. Repeat a stage as needed. These stages are 
 
 A readiness check is a practice aid, not proof of mastery. You do not need perfect execution to add another task.
 
+<details>
+<summary>See examples and common mistakes</summary>
+
 | Stage | Example to practice | Common mistake |
 | --- | --- | --- |
 | 1 | With Wraith, shoot and use cards while keeping teleport available. | Spend the escape to enter a fight without a way out. |
@@ -26,6 +29,8 @@ A readiness check is a practice aid, not proof of mastery. You do not need perfe
 | 4 | Help a nearby ally when your arrival can change the result. | Cross the map toward a fight that will finish before you arrive. |
 | 5 | Check a nearby Walker after a win. Check troopers, defenders, health, and exits before attacking. | Chase a survivor until the objective opportunity ends. |
 | 6 | Signal an objective, then check whether allies actually approach. | Start a team objective alone because the team should be there. |
+
+</details>
 
 Use bot matches when you need more time. Practice complex movement and combinations separately from your main match goal.
 

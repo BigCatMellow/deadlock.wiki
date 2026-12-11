@@ -1,7 +1,7 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Lane movement and map control
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/environment/street.jpg" alt="Deadlock city street" width="840">
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/environment/street.jpg" alt="Deadlock city street" width="420">
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -89,6 +89,15 @@ Before advancing, check these conditions:
 These checks reduce risk. They do not guarantee safety. If information is missing, stay closer to protection and reassess.
 
 If allies do not follow a rotation, reassess before entering. Ping the task, but confirm help through their movement. A plan that requires absent allies is not ready.
+
+<details>
+<summary>See a positioning example</summary>
+
+<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/positioning.svg" alt="Nearby allies may help. A distant ally cannot provide immediate help. Keep a route back to cover." width="420">
+
+This is a conceptual diagram. Nearby help alone does not make a fight safe. Check health, abilities, enemies, and your exit too.
+
+</details>
 
 ### 4.7 Conditions for rotation
 

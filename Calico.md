@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Calico — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/calico/card.png" alt="Calico" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/calico/card.png" alt="Calico" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/calico.svg" alt="Calico" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/calico/1-gloom-bombs.png" alt="Gloom Bombs" width="36"> 1 — Gloom Bombs | Scatter delayed explosives. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/calico/2-leaping-slash.png" alt="Leaping Slash" width="36"> 2 — Leaping Slash | Dash and slash to heal on hero hits. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/calico/3-ava.png" alt="Ava" width="36"> 3 — Ava | Scout and travel as a cat. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/calico/4-return-to-shadows.png" alt="Return to Shadows" width="36"> 4 — Return to Shadows | Become untargetable and damage nearby enemies twice. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/calico/1-gloom-bombs.svg" alt="Gloom Bombs" width="40"> 1 — Gloom Bombs | Scatter delayed explosives. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/calico/2-leaping-slash.svg" alt="Leaping Slash" width="40"> 2 — Leaping Slash | Dash and slash to heal on hero hits. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/calico/3-ava.svg" alt="Ava" width="40"> 3 — Ava | Scout and travel as a cat. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/calico/4-return-to-shadows.svg" alt="Return to Shadows" width="40"> 4 — Return to Shadows | Become untargetable and damage nearby enemies twice. |
 
 **Combat:** Enter with a burst of abilities, reposition and repeat rather than overstay.
 

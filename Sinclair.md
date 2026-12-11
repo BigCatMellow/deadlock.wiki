@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Sinclair — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/sinclair/card.png" alt="Sinclair" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/sinclair/card.png" alt="Sinclair" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/sinclair.svg" alt="Sinclair" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/sinclair/1-vexing-bolt.png" alt="Vexing Bolt" width="36"> 1 — Vexing Bolt | Guide a magical bolt. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/sinclair/2-spectral-assistant.png" alt="Spectral Assistant" width="36"> 2 — Spectral Assistant | Deploy a shooting decoy and swap with it. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/sinclair/3-rabbit-hex.png" alt="Rabbit Hex" width="36"> 3 — Rabbit Hex | Transform enemies and restrict actions. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/sinclair/4-audience-participation.png" alt="Audience Participation" width="36"> 4 — Audience Participation | Copy an enemy ultimate. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/sinclair/1-vexing-bolt.svg" alt="Vexing Bolt" width="40"> 1 — Vexing Bolt | Guide a magical bolt. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/sinclair/2-spectral-assistant.svg" alt="Spectral Assistant" width="40"> 2 — Spectral Assistant | Deploy a shooting decoy and swap with it. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/sinclair/3-rabbit-hex.svg" alt="Rabbit Hex" width="40"> 3 — Rabbit Hex | Transform enemies and restrict actions. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/sinclair/4-audience-participation.svg" alt="Audience Participation" width="40"> 4 — Audience Participation | Copy an enemy ultimate. |
 
 **Combat:** Use spells and copied abilities creatively. Keep enough cooldown and safety to adapt.
 

@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Viscous — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/viscous/card.png" alt="Viscous" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/viscous/card.png" alt="Viscous" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/viscous.svg" alt="Viscous" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/viscous/1-splatter.png" alt="Splatter" width="36"> 1 — Splatter | Throw goo to damage and slow enemies. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/viscous/2-the-cube.png" alt="The Cube" width="36"> 2 — The Cube | Protect and regenerate an ally or yourself. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/viscous/3-puddle-punch.png" alt="Puddle Punch" width="36"> 3 — Puddle Punch | Launch targets with a summoned fist. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/viscous/4-goo-ball.png" alt="Goo Ball" width="36"> 4 — Goo Ball | Bounce around in a resistant stunning ball. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/viscous/1-splatter.svg" alt="Splatter" width="40"> 1 — Splatter | Throw goo to damage and slow enemies. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/viscous/2-the-cube.svg" alt="The Cube" width="40"> 2 — The Cube | Protect and regenerate an ally or yourself. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/viscous/3-puddle-punch.svg" alt="Puddle Punch" width="40"> 3 — Puddle Punch | Launch targets with a summoned fist. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/viscous/4-goo-ball.svg" alt="Goo Ball" width="40"> 4 — Goo Ball | Bounce around in a resistant stunning ball. |
 
 **Combat:** Disrupt movement, save allies with protective tools and improvise with physics.
 

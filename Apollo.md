@@ -1,7 +1,9 @@
 <!-- deadlock-companion: managed gameplay wiki page -->
 # Apollo — Build and abilities
 
-<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/apollo/card.png" alt="Apollo" width="240">
+| Hero | Field notes |
+| :---: | :--- |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/heroes/apollo/card.png" alt="Apollo" width="112"> | <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/nameplates/apollo.svg" alt="Apollo" width="160"><br>**Learn · Build · Adapt** |
 
 *Game artwork: Valve Corporation. [Image sources and credits](https://github.com/BigCatMellow/deadlock/tree/main/docs/wiki/art/game).*
 
@@ -13,10 +15,10 @@ Build purpose: Support the combat goal below. Adjust purchases for the threats i
 
 | Ability | Function |
 |---|---|
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/apollo/1-disengaging-sigil.png" alt="Disengaging Sigil" width="36"> 1 — Disengaging Sigil | Retreat behind a slowing explosion. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/apollo/2-riposte.png" alt="Riposte" width="36"> 2 — Riposte | Deflect attacks and counter with a dash. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/apollo/3-flawless-advance.png" alt="Flawless Advance" width="36"> 3 — Flawless Advance | Time successive lunging sword strikes. |
-| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/99e5b0096c0642ca743162c21f57c43649cc851e/docs/wiki/art/game/abilities/apollo/4-itani-lo-sahn.png" alt="Itani Lo Sahn" width="36"> 4 — Itani Lo Sahn | Disable and slash targets in a delayed attack. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/apollo/1-disengaging-sigil.svg" alt="Disengaging Sigil" width="40"> 1 — Disengaging Sigil | Retreat behind a slowing explosion. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/apollo/2-riposte.svg" alt="Riposte" width="40"> 2 — Riposte | Deflect attacks and counter with a dash. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/apollo/3-flawless-advance.svg" alt="Flawless Advance" width="40"> 3 — Flawless Advance | Time successive lunging sword strikes. |
+| <img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/abilities/apollo/4-itani-lo-sahn.svg" alt="Itani Lo Sahn" width="40"> 4 — Itani Lo Sahn | Disable and slash targets in a delayed attack. |
 
 **Combat:** Use ability pressure and continue the attack with close-range weapon shots.
 
