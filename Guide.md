@@ -21,6 +21,7 @@ Choose one task from [the learning path](Start-here#12-learn-the-game). Use the 
 
 - [Start here](Start-here)
 - [Practice goals and readiness checks](Practice-and-evaluation)
+- [Rotation lesson: should you leave your lane?](Rotation-practice)
 - [Game modes and objectives](Game-modes-and-objectives)
 - [Souls and the economy](Souls-and-the-economy)
 - [Lane movement and map control](Lane-movement-and-map-control)
@@ -103,4 +104,4 @@ Choose one task from [the learning path](Start-here#12-learn-the-game). Use the 
 
 ---
 
-[Complete source guide](https://github.com/BigCatMellow/deadlock/blob/main/docs/Deadlock_STE_Guide.md). Source blob: `8b106790e033e332e78843cf68638ae6c465e905`.
+[Complete source guide](https://github.com/BigCatMellow/deadlock/blob/main/docs/Deadlock_STE_Guide.md). Source blob: `2d42b7ffa08315708669084f2d6fe2f35e2258d5`.

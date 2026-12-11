@@ -12,6 +12,7 @@
 
 - [Start here](Start-here)
 - [Practice goals and readiness checks](Practice-and-evaluation)
+- [Rotation lesson](Rotation-practice)
 - [Game modes and objectives](Game-modes-and-objectives)
 - [Souls and the economy](Souls-and-the-economy)
 - [Lane movement and map control](Lane-movement-and-map-control)

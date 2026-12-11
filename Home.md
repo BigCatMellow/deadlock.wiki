@@ -15,6 +15,8 @@
 
 New to MOBAs? Start with [one skill at a time](Start-here#12-learn-the-game). Use [practice goals and readiness checks](Practice-and-evaluation#151-progress-by-readiness) to choose your next task. Keep [MOBA Fundamentals](MOBA-Fundamentals) available as a reference. You do not need to read everything before playing.
 
+**Between matches:** [Try the rotation lesson](Rotation-practice) before reading its explanation.
+
 | Practice | Add next |
 | :--- | :--- |
 | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/items/extra-stamina.svg" alt="Control your hero navigation icon" width="36">](Movement-and-controls)<br>**[01 · Control your hero](Movement-and-controls)**<br>Shoot, move, and keep an escape. | [<img src="https://raw.githubusercontent.com/BigCatMellow/deadlock/main/docs/wiki/art/field-guide/items/extended-magazine.svg" alt="Collect and spend navigation icon" width="36">](Souls-and-the-economy)<br>**[02 · Collect and spend](Souls-and-the-economy)**<br>Collect souls. Buy useful upgrades. |
